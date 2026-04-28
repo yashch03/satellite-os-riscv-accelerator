@@ -1,0 +1,62 @@
+{
+  "simulation_parameters": {
+    "horizon_s": 600,
+    "decision_step_s": 10,
+    "energy_budget_mj": 80000
+  },
+  "satellite_initial_state": {
+    "r_m": 6778000,
+    "theta_deg": 0.0,
+    "omega_rad_s": 0.001090,
+    "semi_major_axis_km": 6778.0,
+    "eccentricity": 0.0008,
+    "mean_anomaly_rad": 0.05
+  },
+  "debris_catalog": [
+    {
+      "id": 101,
+      "r_m": 6778200,
+      "theta_deg": 0.8,
+      "vr_cms": -200,
+      "vt_cms": 50,
+      "size_cm": 10,
+      "note": "Head-on approach — immediate HIGH-RISK"
+    },
+    {
+      "id": 102,
+      "r_m": 6779000,
+      "theta_deg": 5.0,
+      "vr_cms": -30,
+      "vt_cms": 70,
+      "size_cm": 20,
+      "note": "Large debris — HIGH-RISK at close range"
+    },
+    {
+      "id": 103,
+      "r_m": 6777500,
+      "theta_deg": 15.0,
+      "vr_cms": 15,
+      "vt_cms": -10,
+      "size_cm": 3,
+      "note": "Tiny fragment — WATCH"
+    },
+    {
+      "id": 104,
+      "r_m": 6790000,
+      "theta_deg": 60.0,
+      "vr_cms": -400,
+      "vt_cms": 100,
+      "size_cm": 50,
+      "note": "Rocket stage — very fast inbound"
+    },
+    {
+      "id": 105,
+      "r_m": 6760000,
+      "theta_deg": 200.0,
+      "vr_cms": 10,
+      "vt_cms": 20,
+      "size_cm": 6,
+      "note": "Distant — SAFE"
+    }
+  ]
+}

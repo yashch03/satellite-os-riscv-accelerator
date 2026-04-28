@@ -1,0 +1,2227 @@
+==============================================
+ Satellite OS — Debris-Avoidance RTOS Simulator
+==============================================
+
+[SCENARIO] Loading from 'Part1_Software/scenarios/conic_scenario_dataset.json' ...
+[SCENARIO] horizon=1800000 ms  debris=6  budget=150000.00 mJ
+[SCENARIO-PARAMETERS]
+[SCENARIO-PARAMETERS]
+  horizon_ms=1800000
+  decision_step_ms=10000
+  energy_budget_mj=150000.00
+  debris_objects_tracked=6
+  satellite_r_m=6771000
+  satellite_theta_mdeg=0
+
+[T=00000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=6
+[T=01000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=141 size_cm=15 dr_m=141 dtheta_mdeg=1 risk_confidence=0.9513
+  [risk-item] debris_id=2 class=WATCH proximity=841 size_cm=8 dr_m=841 dtheta_mdeg=50 risk_confidence=0.9361
+  [risk-item] debris_id=3 class=WATCH proximity=15738 size_cm=25 dr_m=15613 dtheta_mdeg=25000 risk_confidence=0.7524
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=58 size_cm=10 dr_m=58 dtheta_mdeg=0 risk_confidence=0.9518
+  [risk-item] debris_id=6 class=WATCH proximity=35757 size_cm=40 dr_m=35607 dtheta_mdeg=30000 risk_confidence=0.3779
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=02000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=141 id=5:prox=58
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=86 id=1:prox_after=86 id=5:prox_after=111
+[T=03000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=2 energy_mj=0.0070
+
+[T=04000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00000BB8 r=00673762 th=00000000 hr=2 dv=3 dr=-1 cpu=100.00% [CRC:70DA G]
+  --- TX WINDOW CLOSED (1 packets) ---
+
+[T=05000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=10000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=11000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=87 size_cm=15 dr_m=87 dtheta_mdeg=1 risk_confidence=0.9518
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=787 size_cm=8 dr_m=787 dtheta_mdeg=50 risk_confidence=0.9373
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35693 size_cm=40 dr_m=35543 dtheta_mdeg=30000 risk_confidence=0.3761
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=12000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=87 id=2:prox=787 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=15000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=20000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=21000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=85 size_cm=15 dr_m=85 dtheta_mdeg=1 risk_confidence=0.9518
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=785 size_cm=8 dr_m=785 dtheta_mdeg=50 risk_confidence=0.9373
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35681 size_cm=40 dr_m=35531 dtheta_mdeg=30000 risk_confidence=0.3758
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=22000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=85 id=2:prox=785 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=23000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.0280
+[T=25000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=30000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=31000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=83 size_cm=15 dr_m=83 dtheta_mdeg=1 risk_confidence=0.9518
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=783 size_cm=8 dr_m=783 dtheta_mdeg=50 risk_confidence=0.9374
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35669 size_cm=40 dr_m=35519 dtheta_mdeg=30000 risk_confidence=0.3755
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=32000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=83 id=2:prox=783 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=35000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=40000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=41000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=81 size_cm=15 dr_m=81 dtheta_mdeg=1 risk_confidence=0.9518
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=781 size_cm=8 dr_m=781 dtheta_mdeg=50 risk_confidence=0.9374
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35657 size_cm=40 dr_m=35507 dtheta_mdeg=30000 risk_confidence=0.3751
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=42000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=81 id=2:prox=781 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=43000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.0455
+[T=45000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=50000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=51000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=79 size_cm=15 dr_m=79 dtheta_mdeg=1 risk_confidence=0.9519
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=779 size_cm=8 dr_m=779 dtheta_mdeg=50 risk_confidence=0.9375
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35645 size_cm=40 dr_m=35495 dtheta_mdeg=30000 risk_confidence=0.3748
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=52000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=79 id=2:prox=779 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=55000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=60000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=61000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=77 size_cm=15 dr_m=77 dtheta_mdeg=1 risk_confidence=0.9519
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=777 size_cm=8 dr_m=777 dtheta_mdeg=50 risk_confidence=0.9375
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35633 size_cm=40 dr_m=35483 dtheta_mdeg=30000 risk_confidence=0.3745
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=62000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=77 id=2:prox=777 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=63000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.0631
+
+[T=64000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000059D8 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=84.93% [CRC:4A68 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0000A7F8 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=81.85% [CRC:7CD0 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0000F618 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=80.61% [CRC:3F58 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=65000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=70000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=71000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=75 size_cm=15 dr_m=75 dtheta_mdeg=1 risk_confidence=0.9519
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=775 size_cm=8 dr_m=775 dtheta_mdeg=50 risk_confidence=0.9376
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35621 size_cm=40 dr_m=35471 dtheta_mdeg=30000 risk_confidence=0.3741
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=72000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=75 id=2:prox=775 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=75000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=80000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=81000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=73 size_cm=15 dr_m=73 dtheta_mdeg=1 risk_confidence=0.9519
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=773 size_cm=8 dr_m=773 dtheta_mdeg=50 risk_confidence=0.9376
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35609 size_cm=40 dr_m=35459 dtheta_mdeg=30000 risk_confidence=0.3738
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=82000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=73 id=2:prox=773 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=83000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.0841
+[T=85000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=90000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=91000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=71 size_cm=15 dr_m=71 dtheta_mdeg=1 risk_confidence=0.9519
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=771 size_cm=8 dr_m=771 dtheta_mdeg=50 risk_confidence=0.9377
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35597 size_cm=40 dr_m=35447 dtheta_mdeg=30000 risk_confidence=0.3735
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=92000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=71 id=2:prox=771 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=95000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=100000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=101000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=69 size_cm=15 dr_m=69 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=769 size_cm=8 dr_m=769 dtheta_mdeg=50 risk_confidence=0.9377
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35585 size_cm=40 dr_m=35435 dtheta_mdeg=30000 risk_confidence=0.3732
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=102000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=69 id=2:prox=769 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=103000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.1016
+[T=105000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=110000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=111000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=67 size_cm=15 dr_m=67 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=767 size_cm=8 dr_m=767 dtheta_mdeg=50 risk_confidence=0.9378
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35573 size_cm=40 dr_m=35423 dtheta_mdeg=30000 risk_confidence=0.3728
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=112000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=67 id=2:prox=767 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=115000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=120000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=121000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=65 size_cm=15 dr_m=65 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=765 size_cm=8 dr_m=765 dtheta_mdeg=50 risk_confidence=0.9378
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35561 size_cm=40 dr_m=35411 dtheta_mdeg=30000 risk_confidence=0.3725
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=122000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=65 id=2:prox=765 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=123000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.1192
+
+[T=124000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00014438 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=80.35% [CRC:54B4 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00019258 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=79.86% [CRC:902C G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0001E078 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=79.52% [CRC:8189 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=125000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=130000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=131000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=63 size_cm=15 dr_m=63 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=763 size_cm=8 dr_m=763 dtheta_mdeg=50 risk_confidence=0.9378
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35549 size_cm=40 dr_m=35399 dtheta_mdeg=30000 risk_confidence=0.3722
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=132000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=63 id=2:prox=763 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=135000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=140000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=141000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=61 size_cm=15 dr_m=61 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=761 size_cm=8 dr_m=761 dtheta_mdeg=50 risk_confidence=0.9379
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35537 size_cm=40 dr_m=35387 dtheta_mdeg=30000 risk_confidence=0.3719
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=142000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=61 id=2:prox=761 id=5:prox=110
+  [maneuver-action] type=none reason=no_improvement_found
+[T=143000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.1402
+[T=145000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=150000ms] T1 [PHYSICS]   | sat r=6764439m θ=0 mdeg | debris_count=6
+[T=151000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=59 size_cm=15 dr_m=59 dtheta_mdeg=1 risk_confidence=0.9520
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=759 size_cm=8 dr_m=759 dtheta_mdeg=50 risk_confidence=0.9379
+  [risk-item] debris_id=3 class=WATCH proximity=15686 size_cm=25 dr_m=15561 dtheta_mdeg=25000 risk_confidence=0.7536
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=110 size_cm=10 dr_m=110 dtheta_mdeg=0 risk_confidence=0.9511
+  [risk-item] debris_id=6 class=WATCH proximity=35525 size_cm=40 dr_m=35375 dtheta_mdeg=30000 risk_confidence=0.3715
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=152000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=59 id=2:prox=759 id=5:prox=110
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=99 id=1:prox_after=99 id=2:prox_after=602 id=5:prox_after=266
+[T=155000ms] T1 [PHYSICS]   | sat r=6764491m θ=0 mdeg | debris_count=6
+[T=160000ms] T1 [PHYSICS]   | sat r=6764594m θ=0 mdeg | debris_count=6
+[T=161000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=98 size_cm=15 dr_m=98 dtheta_mdeg=1 risk_confidence=0.9517
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=602 size_cm=8 dr_m=602 dtheta_mdeg=50 risk_confidence=0.9413
+  [risk-item] debris_id=3 class=WATCH proximity=15531 size_cm=25 dr_m=15406 dtheta_mdeg=25000 risk_confidence=0.7570
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=265 size_cm=10 dr_m=265 dtheta_mdeg=0 risk_confidence=0.9488
+  [risk-item] debris_id=6 class=WATCH proximity=35358 size_cm=40 dr_m=35208 dtheta_mdeg=30000 risk_confidence=0.3669
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=162000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=98 id=2:prox=602 id=5:prox=265
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=153 id=1:prox_after=153 id=2:prox_after=548 id=5:prox_after=318
+[T=163000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.1577
+[T=165000ms] T1 [PHYSICS]   | sat r=6764646m θ=0 mdeg | debris_count=6
+[T=170000ms] T1 [PHYSICS]   | sat r=6764646m θ=0 mdeg | debris_count=6
+[T=171000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=152 size_cm=15 dr_m=152 dtheta_mdeg=1 risk_confidence=0.9512
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=548 size_cm=8 dr_m=548 dtheta_mdeg=50 risk_confidence=0.9424
+  [risk-item] debris_id=3 class=WATCH proximity=15479 size_cm=25 dr_m=15354 dtheta_mdeg=25000 risk_confidence=0.7581
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=317 size_cm=10 dr_m=317 dtheta_mdeg=0 risk_confidence=0.9481
+  [risk-item] debris_id=6 class=WATCH proximity=35294 size_cm=40 dr_m=35144 dtheta_mdeg=30000 risk_confidence=0.3652
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=172000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=152 id=2:prox=548 id=5:prox=317
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=207 id=1:prox_after=207 id=2:prox_after=494 id=5:prox_after=370
+[T=175000ms] T1 [PHYSICS]   | sat r=6764698m θ=0 mdeg | debris_count=6
+[T=180000ms] T1 [PHYSICS]   | sat r=6764698m θ=0 mdeg | debris_count=6
+[T=181000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=206 size_cm=15 dr_m=206 dtheta_mdeg=1 risk_confidence=0.9507
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=494 size_cm=8 dr_m=494 dtheta_mdeg=50 risk_confidence=0.9435
+  [risk-item] debris_id=3 class=WATCH proximity=15427 size_cm=25 dr_m=15302 dtheta_mdeg=25000 risk_confidence=0.7593
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=369 size_cm=10 dr_m=369 dtheta_mdeg=0 risk_confidence=0.9473
+  [risk-item] debris_id=6 class=WATCH proximity=35230 size_cm=40 dr_m=35080 dtheta_mdeg=30000 risk_confidence=0.3635
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=182000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=206 id=2:prox=494 id=5:prox=369
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=261 id=1:prox_after=261 id=2:prox_after=440 id=5:prox_after=422
+[T=183000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.1753
+
+[T=184000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00022E98 r=00673797 th=00000000 hr=3 dv=0 dr=0 cpu=79.51% [CRC:6597 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00027CB8 r=00673831 th=00000000 hr=3 dv=3 dr=-1 cpu=79.29% [CRC:5077 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0002CAD8 r=00673899 th=00000000 hr=3 dv=3 dr=-1 cpu=79.12% [CRC:A26E G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=185000ms] T1 [PHYSICS]   | sat r=6764750m θ=0 mdeg | debris_count=6
+[T=190000ms] T1 [PHYSICS]   | sat r=6764750m θ=0 mdeg | debris_count=6
+[T=191000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=260 size_cm=15 dr_m=260 dtheta_mdeg=1 risk_confidence=0.9502
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=440 size_cm=8 dr_m=440 dtheta_mdeg=50 risk_confidence=0.9445
+  [risk-item] debris_id=3 class=WATCH proximity=15375 size_cm=25 dr_m=15250 dtheta_mdeg=25000 risk_confidence=0.7604
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=421 size_cm=10 dr_m=421 dtheta_mdeg=0 risk_confidence=0.9465
+  [risk-item] debris_id=6 class=WATCH proximity=35166 size_cm=40 dr_m=35016 dtheta_mdeg=30000 risk_confidence=0.3617
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=192000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=260 id=2:prox=440 id=5:prox=421
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=315 id=1:prox_after=315 id=2:prox_after=386 id=5:prox_after=474
+[T=195000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=200000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=201000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=314 size_cm=15 dr_m=314 dtheta_mdeg=1 risk_confidence=0.9496
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=386 size_cm=8 dr_m=386 dtheta_mdeg=50 risk_confidence=0.9456
+  [risk-item] debris_id=3 class=WATCH proximity=15323 size_cm=25 dr_m=15198 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=473 size_cm=10 dr_m=473 dtheta_mdeg=0 risk_confidence=0.9457
+  [risk-item] debris_id=6 class=WATCH proximity=35102 size_cm=40 dr_m=34952 dtheta_mdeg=30000 risk_confidence=0.3600
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=202000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=314 id=2:prox=386 id=5:prox=473
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=332 id=1:prox_after=369 id=2:prox_after=332 id=5:prox_after=526
+[T=203000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.1963
+[T=205000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=210000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=211000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=368 size_cm=15 dr_m=368 dtheta_mdeg=1 risk_confidence=0.9491
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=332 size_cm=8 dr_m=332 dtheta_mdeg=50 risk_confidence=0.9466
+  [risk-item] debris_id=3 class=WATCH proximity=15271 size_cm=25 dr_m=15146 dtheta_mdeg=25000 risk_confidence=0.7627
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=525 size_cm=10 dr_m=525 dtheta_mdeg=0 risk_confidence=0.9449
+  [risk-item] debris_id=6 class=WATCH proximity=35038 size_cm=40 dr_m=34888 dtheta_mdeg=30000 risk_confidence=0.3583
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=212000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=368 id=2:prox=332 id=5:prox=525
+  [maneuver-action] type=none reason=no_improvement_found
+[T=215000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=220000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=221000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=370 size_cm=15 dr_m=370 dtheta_mdeg=1 risk_confidence=0.9491
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=330 size_cm=8 dr_m=330 dtheta_mdeg=50 risk_confidence=0.9467
+  [risk-item] debris_id=3 class=WATCH proximity=15271 size_cm=25 dr_m=15146 dtheta_mdeg=25000 risk_confidence=0.7627
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=525 size_cm=10 dr_m=525 dtheta_mdeg=0 risk_confidence=0.9449
+  [risk-item] debris_id=6 class=WATCH proximity=35026 size_cm=40 dr_m=34876 dtheta_mdeg=30000 risk_confidence=0.3579
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=222000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=370 id=2:prox=330 id=5:prox=525
+  [maneuver-action] type=none reason=no_improvement_found
+[T=223000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.2138
+[T=225000ms] T1 [PHYSICS]   | sat r=6764957m θ=0 mdeg | debris_count=6
+[T=230000ms] T1 [PHYSICS]   | sat r=6764957m θ=0 mdeg | debris_count=6
+[T=231000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=475 size_cm=15 dr_m=475 dtheta_mdeg=1 risk_confidence=0.9481
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=225 size_cm=8 dr_m=225 dtheta_mdeg=50 risk_confidence=0.9486
+  [risk-item] debris_id=3 class=WATCH proximity=15168 size_cm=25 dr_m=15043 dtheta_mdeg=25000 risk_confidence=0.7649
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=628 size_cm=10 dr_m=628 dtheta_mdeg=0 risk_confidence=0.9433
+  [risk-item] debris_id=6 class=WATCH proximity=34911 size_cm=40 dr_m=34761 dtheta_mdeg=30000 risk_confidence=0.3548
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=232000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=475 id=2:prox=225 id=5:prox=628
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=275 id=1:prox_after=426 id=2:prox_after=275 id=5:prox_after=577
+[T=235000ms] T1 [PHYSICS]   | sat r=6764905m θ=0 mdeg | debris_count=6
+[T=240000ms] T1 [PHYSICS]   | sat r=6764905m θ=0 mdeg | debris_count=6
+[T=241000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=425 size_cm=15 dr_m=425 dtheta_mdeg=1 risk_confidence=0.9486
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=275 size_cm=8 dr_m=275 dtheta_mdeg=50 risk_confidence=0.9477
+  [risk-item] debris_id=3 class=WATCH proximity=15220 size_cm=25 dr_m=15095 dtheta_mdeg=25000 risk_confidence=0.7638
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=576 size_cm=10 dr_m=576 dtheta_mdeg=0 risk_confidence=0.9441
+  [risk-item] debris_id=6 class=WATCH proximity=34951 size_cm=40 dr_m=34801 dtheta_mdeg=30000 risk_confidence=0.3559
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=242000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=425 id=2:prox=275 id=5:prox=576
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=324 id=1:prox_after=377 id=2:prox_after=324 id=5:prox_after=526
+[T=243000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.2314
+
+[T=244000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000318F8 r=00673901 th=00000000 hr=3 dv=3 dr=-1 cpu=79.16% [CRC:2083 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00036718 r=00673936 th=00000000 hr=3 dv=0 dr=0 cpu=79.03% [CRC:5E8F G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0003B538 r=00673968 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.92% [CRC:BE94 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=245000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=250000ms] T1 [PHYSICS]   | sat r=6764854m θ=0 mdeg | debris_count=6
+[T=251000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=376 size_cm=15 dr_m=376 dtheta_mdeg=1 risk_confidence=0.9491
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=324 size_cm=8 dr_m=324 dtheta_mdeg=50 risk_confidence=0.9468
+  [risk-item] debris_id=3 class=WATCH proximity=15271 size_cm=25 dr_m=15146 dtheta_mdeg=25000 risk_confidence=0.7627
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=525 size_cm=10 dr_m=525 dtheta_mdeg=0 risk_confidence=0.9449
+  [risk-item] debris_id=6 class=WATCH proximity=34990 size_cm=40 dr_m=34840 dtheta_mdeg=30000 risk_confidence=0.3570
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=252000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=376 id=2:prox=324 id=5:prox=525
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=327 id=1:prox_after=327 id=2:prox_after=374 id=5:prox_after=474
+[T=255000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=260000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=261000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=326 size_cm=15 dr_m=326 dtheta_mdeg=1 risk_confidence=0.9495
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=374 size_cm=8 dr_m=374 dtheta_mdeg=50 risk_confidence=0.9458
+  [risk-item] debris_id=3 class=WATCH proximity=15323 size_cm=25 dr_m=15198 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=473 size_cm=10 dr_m=473 dtheta_mdeg=0 risk_confidence=0.9457
+  [risk-item] debris_id=6 class=WATCH proximity=35030 size_cm=40 dr_m=34880 dtheta_mdeg=30000 risk_confidence=0.3581
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=262000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=326 id=2:prox=374 id=5:prox=473
+  [maneuver-action] type=none reason=no_improvement_found
+[T=263000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.2524
+[T=265000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=270000ms] T1 [PHYSICS]   | sat r=6764802m θ=0 mdeg | debris_count=6
+[T=271000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=328 size_cm=15 dr_m=328 dtheta_mdeg=1 risk_confidence=0.9495
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=372 size_cm=8 dr_m=372 dtheta_mdeg=50 risk_confidence=0.9458
+  [risk-item] debris_id=3 class=WATCH proximity=15323 size_cm=25 dr_m=15198 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=473 size_cm=10 dr_m=473 dtheta_mdeg=0 risk_confidence=0.9457
+  [risk-item] debris_id=6 class=WATCH proximity=35018 size_cm=40 dr_m=34868 dtheta_mdeg=30000 risk_confidence=0.3577
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=272000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=328 id=2:prox=372 id=5:prox=473
+  [maneuver-action] type=none reason=no_improvement_found
+[T=275000ms] T1 [PHYSICS]   | sat r=6764905m θ=0 mdeg | debris_count=6
+[T=280000ms] T1 [PHYSICS]   | sat r=6764905m θ=0 mdeg | debris_count=6
+[T=281000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=433 size_cm=15 dr_m=433 dtheta_mdeg=1 risk_confidence=0.9485
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=267 size_cm=8 dr_m=267 dtheta_mdeg=50 risk_confidence=0.9478
+  [risk-item] debris_id=3 class=WATCH proximity=15220 size_cm=25 dr_m=15095 dtheta_mdeg=25000 risk_confidence=0.7638
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=576 size_cm=10 dr_m=576 dtheta_mdeg=0 risk_confidence=0.9441
+  [risk-item] debris_id=6 class=WATCH proximity=34903 size_cm=40 dr_m=34753 dtheta_mdeg=30000 risk_confidence=0.3546
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=282000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=433 id=2:prox=267 id=5:prox=576
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=317 id=1:prox_after=384 id=2:prox_after=317 id=5:prox_after=525
+[T=283000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.2699
+[T=285000ms] T1 [PHYSICS]   | sat r=6764853m θ=0 mdeg | debris_count=6
+[T=290000ms] T1 [PHYSICS]   | sat r=6764853m θ=0 mdeg | debris_count=6
+[T=291000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=383 size_cm=15 dr_m=383 dtheta_mdeg=1 risk_confidence=0.9490
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=317 size_cm=8 dr_m=317 dtheta_mdeg=50 risk_confidence=0.9469
+  [risk-item] debris_id=3 class=WATCH proximity=15272 size_cm=25 dr_m=15147 dtheta_mdeg=25000 risk_confidence=0.7627
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=524 size_cm=10 dr_m=524 dtheta_mdeg=0 risk_confidence=0.9449
+  [risk-item] debris_id=6 class=WATCH proximity=34943 size_cm=40 dr_m=34793 dtheta_mdeg=30000 risk_confidence=0.3557
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=292000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=383 id=2:prox=317 id=5:prox=524
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=334 id=1:prox_after=334 id=2:prox_after=367 id=5:prox_after=473
+[T=295000ms] T1 [PHYSICS]   | sat r=6764801m θ=0 mdeg | debris_count=6
+[T=300000ms] T1 [PHYSICS]   | sat r=6764801m θ=0 mdeg | debris_count=6
+[T=301000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=333 size_cm=15 dr_m=333 dtheta_mdeg=1 risk_confidence=0.9495
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=367 size_cm=8 dr_m=367 dtheta_mdeg=50 risk_confidence=0.9460
+  [risk-item] debris_id=3 class=WATCH proximity=15324 size_cm=25 dr_m=15199 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=472 size_cm=10 dr_m=472 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34983 size_cm=40 dr_m=34833 dtheta_mdeg=30000 risk_confidence=0.3568
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=302000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=333 id=2:prox=367 id=5:prox=472
+  [maneuver-action] type=none reason=no_improvement_found
+[T=303000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.2875
+
+[T=304000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00040358 r=00673902 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.96% [CRC:BCBA G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00045178 r=00673968 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.88% [CRC:4D0F G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00049F98 r=00673901 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.80% [CRC:0AC5 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=305000ms] T1 [PHYSICS]   | sat r=6764801m θ=0 mdeg | debris_count=6
+[T=310000ms] T1 [PHYSICS]   | sat r=6764801m θ=0 mdeg | debris_count=6
+[T=311000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=335 size_cm=15 dr_m=335 dtheta_mdeg=1 risk_confidence=0.9494
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=365 size_cm=8 dr_m=365 dtheta_mdeg=50 risk_confidence=0.9460
+  [risk-item] debris_id=3 class=WATCH proximity=15324 size_cm=25 dr_m=15199 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=472 size_cm=10 dr_m=472 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34971 size_cm=40 dr_m=34821 dtheta_mdeg=30000 risk_confidence=0.3564
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=312000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=335 id=2:prox=365 id=5:prox=472
+  [maneuver-action] type=none reason=no_improvement_found
+[T=315000ms] T1 [PHYSICS]   | sat r=6764801m θ=0 mdeg | debris_count=6
+[T=320000ms] T1 [PHYSICS]   | sat r=6764904m θ=0 mdeg | debris_count=6
+[T=321000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=440 size_cm=15 dr_m=440 dtheta_mdeg=1 risk_confidence=0.9484
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=260 size_cm=8 dr_m=260 dtheta_mdeg=50 risk_confidence=0.9480
+  [risk-item] debris_id=3 class=WATCH proximity=15221 size_cm=25 dr_m=15096 dtheta_mdeg=25000 risk_confidence=0.7638
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=575 size_cm=10 dr_m=575 dtheta_mdeg=0 risk_confidence=0.9441
+  [risk-item] debris_id=6 class=WATCH proximity=34856 size_cm=40 dr_m=34706 dtheta_mdeg=30000 risk_confidence=0.3534
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=322000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=440 id=2:prox=260 id=5:prox=575
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=310 id=1:prox_after=391 id=2:prox_after=310 id=5:prox_after=524
+[T=323000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.3085
+[T=325000ms] T1 [PHYSICS]   | sat r=6764852m θ=0 mdeg | debris_count=6
+[T=330000ms] T1 [PHYSICS]   | sat r=6764852m θ=0 mdeg | debris_count=6
+[T=331000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=390 size_cm=15 dr_m=390 dtheta_mdeg=1 risk_confidence=0.9489
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=310 size_cm=8 dr_m=310 dtheta_mdeg=50 risk_confidence=0.9470
+  [risk-item] debris_id=3 class=WATCH proximity=15273 size_cm=25 dr_m=15148 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=523 size_cm=10 dr_m=523 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34896 size_cm=40 dr_m=34746 dtheta_mdeg=30000 risk_confidence=0.3544
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=332000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=390 id=2:prox=310 id=5:prox=523
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=341 id=1:prox_after=341 id=2:prox_after=360 id=5:prox_after=472
+[T=335000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=340000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=341000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=340 size_cm=15 dr_m=340 dtheta_mdeg=1 risk_confidence=0.9494
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=360 size_cm=8 dr_m=360 dtheta_mdeg=50 risk_confidence=0.9461
+  [risk-item] debris_id=3 class=WATCH proximity=15325 size_cm=25 dr_m=15200 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=471 size_cm=10 dr_m=471 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34936 size_cm=40 dr_m=34786 dtheta_mdeg=30000 risk_confidence=0.3555
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=342000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=340 id=2:prox=360 id=5:prox=471
+  [maneuver-action] type=none reason=no_improvement_found
+[T=343000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.3260
+[T=345000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=350000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=351000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=342 size_cm=15 dr_m=342 dtheta_mdeg=1 risk_confidence=0.9494
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=358 size_cm=8 dr_m=358 dtheta_mdeg=50 risk_confidence=0.9461
+  [risk-item] debris_id=3 class=WATCH proximity=15325 size_cm=25 dr_m=15200 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=471 size_cm=10 dr_m=471 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34924 size_cm=40 dr_m=34774 dtheta_mdeg=30000 risk_confidence=0.3552
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=352000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=342 id=2:prox=358 id=5:prox=471
+  [maneuver-action] type=none reason=no_improvement_found
+[T=355000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=360000ms] T1 [PHYSICS]   | sat r=6764904m θ=0 mdeg | debris_count=6
+[T=361000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=448 size_cm=15 dr_m=448 dtheta_mdeg=1 risk_confidence=0.9483
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=252 size_cm=8 dr_m=252 dtheta_mdeg=50 risk_confidence=0.9481
+  [risk-item] debris_id=3 class=WATCH proximity=15221 size_cm=25 dr_m=15096 dtheta_mdeg=25000 risk_confidence=0.7638
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=575 size_cm=10 dr_m=575 dtheta_mdeg=0 risk_confidence=0.9441
+  [risk-item] debris_id=6 class=WATCH proximity=34808 size_cm=40 dr_m=34658 dtheta_mdeg=30000 risk_confidence=0.3521
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=362000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=448 id=2:prox=252 id=5:prox=575
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=302 id=1:prox_after=399 id=2:prox_after=302 id=5:prox_after=524
+[T=363000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.3436
+
+[T=364000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0004EDB8 r=00673967 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.84% [CRC:58B2 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00053BD8 r=00673900 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.78% [CRC:AD32 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000589F8 r=00673967 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.72% [CRC:EFD3 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=365000ms] T1 [PHYSICS]   | sat r=6764852m θ=0 mdeg | debris_count=6
+[T=370000ms] T1 [PHYSICS]   | sat r=6764852m θ=0 mdeg | debris_count=6
+[T=371000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=398 size_cm=15 dr_m=398 dtheta_mdeg=1 risk_confidence=0.9488
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=302 size_cm=8 dr_m=302 dtheta_mdeg=50 risk_confidence=0.9472
+  [risk-item] debris_id=3 class=WATCH proximity=15273 size_cm=25 dr_m=15148 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=523 size_cm=10 dr_m=523 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34848 size_cm=40 dr_m=34698 dtheta_mdeg=30000 risk_confidence=0.3532
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=372000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=398 id=2:prox=302 id=5:prox=523
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=349 id=1:prox_after=349 id=2:prox_after=352 id=5:prox_after=472
+[T=375000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=380000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=381000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=348 size_cm=15 dr_m=348 dtheta_mdeg=1 risk_confidence=0.9493
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=352 size_cm=8 dr_m=352 dtheta_mdeg=50 risk_confidence=0.9462
+  [risk-item] debris_id=3 class=WATCH proximity=15325 size_cm=25 dr_m=15200 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=471 size_cm=10 dr_m=471 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34888 size_cm=40 dr_m=34738 dtheta_mdeg=30000 risk_confidence=0.3542
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=382000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=348 id=2:prox=352 id=5:prox=471
+  [maneuver-action] type=none reason=no_improvement_found
+[T=383000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.3646
+[T=385000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=390000ms] T1 [PHYSICS]   | sat r=6764800m θ=0 mdeg | debris_count=6
+[T=391000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=350 size_cm=15 dr_m=350 dtheta_mdeg=1 risk_confidence=0.9493
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=350 size_cm=8 dr_m=350 dtheta_mdeg=50 risk_confidence=0.9463
+  [risk-item] debris_id=3 class=WATCH proximity=15325 size_cm=25 dr_m=15200 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=471 size_cm=10 dr_m=471 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34876 size_cm=40 dr_m=34726 dtheta_mdeg=30000 risk_confidence=0.3539
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=392000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=350 id=2:prox=350 id=5:prox=471
+  [maneuver-action] type=none reason=no_improvement_found
+[T=395000ms] T1 [PHYSICS]   | sat r=6764903m θ=0 mdeg | debris_count=6
+[T=400000ms] T1 [PHYSICS]   | sat r=6764903m θ=0 mdeg | debris_count=6
+[T=401000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=455 size_cm=15 dr_m=455 dtheta_mdeg=1 risk_confidence=0.9483
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=245 size_cm=8 dr_m=245 dtheta_mdeg=50 risk_confidence=0.9482
+  [risk-item] debris_id=3 class=WATCH proximity=15222 size_cm=25 dr_m=15097 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=574 size_cm=10 dr_m=574 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34761 size_cm=40 dr_m=34611 dtheta_mdeg=30000 risk_confidence=0.3508
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=402000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=455 id=2:prox=245 id=5:prox=574
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=295 id=1:prox_after=406 id=2:prox_after=295 id=5:prox_after=523
+[T=403000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.3821
+[T=405000ms] T1 [PHYSICS]   | sat r=6764851m θ=0 mdeg | debris_count=6
+[T=410000ms] T1 [PHYSICS]   | sat r=6764851m θ=0 mdeg | debris_count=6
+[T=411000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=405 size_cm=15 dr_m=405 dtheta_mdeg=1 risk_confidence=0.9488
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=295 size_cm=8 dr_m=295 dtheta_mdeg=50 risk_confidence=0.9473
+  [risk-item] debris_id=3 class=WATCH proximity=15274 size_cm=25 dr_m=15149 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=522 size_cm=10 dr_m=522 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34801 size_cm=40 dr_m=34651 dtheta_mdeg=30000 risk_confidence=0.3519
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=412000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=405 id=2:prox=295 id=5:prox=522
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=345 id=1:prox_after=356 id=2:prox_after=345 id=5:prox_after=471
+[T=415000ms] T1 [PHYSICS]   | sat r=6764799m θ=0 mdeg | debris_count=6
+[T=420000ms] T1 [PHYSICS]   | sat r=6764799m θ=0 mdeg | debris_count=6
+[T=421000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=355 size_cm=15 dr_m=355 dtheta_mdeg=1 risk_confidence=0.9493
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=345 size_cm=8 dr_m=345 dtheta_mdeg=50 risk_confidence=0.9464
+  [risk-item] debris_id=3 class=WATCH proximity=15326 size_cm=25 dr_m=15201 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=470 size_cm=10 dr_m=470 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34841 size_cm=40 dr_m=34691 dtheta_mdeg=30000 risk_confidence=0.3530
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=422000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=355 id=2:prox=345 id=5:prox=470
+  [maneuver-action] type=none reason=no_improvement_found
+[T=423000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.3997
+
+[T=424000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0005D818 r=00673900 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.76% [CRC:73BE G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00062638 r=00673966 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.70% [CRC:16AC G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00067458 r=006738FF th=00000000 hr=3 dv=-3 dr=-1 cpu=78.66% [CRC:94CB G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=425000ms] T1 [PHYSICS]   | sat r=6764903m θ=0 mdeg | debris_count=6
+[T=430000ms] T1 [PHYSICS]   | sat r=6764903m θ=0 mdeg | debris_count=6
+[T=431000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=461 size_cm=15 dr_m=461 dtheta_mdeg=1 risk_confidence=0.9482
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=239 size_cm=8 dr_m=239 dtheta_mdeg=50 risk_confidence=0.9483
+  [risk-item] debris_id=3 class=WATCH proximity=15222 size_cm=25 dr_m=15097 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=574 size_cm=10 dr_m=574 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34725 size_cm=40 dr_m=34575 dtheta_mdeg=30000 risk_confidence=0.3499
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=432000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=461 id=2:prox=239 id=5:prox=574
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=289 id=1:prox_after=412 id=2:prox_after=289 id=5:prox_after=523
+[T=435000ms] T1 [PHYSICS]   | sat r=6764851m θ=0 mdeg | debris_count=6
+[T=440000ms] T1 [PHYSICS]   | sat r=6764851m θ=0 mdeg | debris_count=6
+[T=441000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=411 size_cm=15 dr_m=411 dtheta_mdeg=1 risk_confidence=0.9487
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=289 size_cm=8 dr_m=289 dtheta_mdeg=50 risk_confidence=0.9474
+  [risk-item] debris_id=3 class=WATCH proximity=15274 size_cm=25 dr_m=15149 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=522 size_cm=10 dr_m=522 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34765 size_cm=40 dr_m=34615 dtheta_mdeg=30000 risk_confidence=0.3509
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=442000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=411 id=2:prox=289 id=5:prox=522
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=339 id=1:prox_after=362 id=2:prox_after=339 id=5:prox_after=471
+[T=443000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.4207
+[T=445000ms] T1 [PHYSICS]   | sat r=6764799m θ=0 mdeg | debris_count=6
+[T=450000ms] T1 [PHYSICS]   | sat r=6764799m θ=0 mdeg | debris_count=6
+[T=451000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=361 size_cm=15 dr_m=361 dtheta_mdeg=1 risk_confidence=0.9492
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=339 size_cm=8 dr_m=339 dtheta_mdeg=50 risk_confidence=0.9465
+  [risk-item] debris_id=3 class=WATCH proximity=15326 size_cm=25 dr_m=15201 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=470 size_cm=10 dr_m=470 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34805 size_cm=40 dr_m=34655 dtheta_mdeg=30000 risk_confidence=0.3520
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=452000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=361 id=2:prox=339 id=5:prox=470
+  [maneuver-action] type=none reason=no_improvement_found
+[T=455000ms] T1 [PHYSICS]   | sat r=6764799m θ=0 mdeg | debris_count=6
+[T=460000ms] T1 [PHYSICS]   | sat r=6764902m θ=0 mdeg | debris_count=6
+[T=461000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=466 size_cm=15 dr_m=466 dtheta_mdeg=1 risk_confidence=0.9482
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=234 size_cm=8 dr_m=234 dtheta_mdeg=50 risk_confidence=0.9485
+  [risk-item] debris_id=3 class=WATCH proximity=15223 size_cm=25 dr_m=15098 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=573 size_cm=10 dr_m=573 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34690 size_cm=40 dr_m=34540 dtheta_mdeg=30000 risk_confidence=0.3489
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=462000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=466 id=2:prox=234 id=5:prox=573
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=284 id=1:prox_after=417 id=2:prox_after=284 id=5:prox_after=522
+[T=463000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.4382
+[T=465000ms] T1 [PHYSICS]   | sat r=6764850m θ=0 mdeg | debris_count=6
+[T=470000ms] T1 [PHYSICS]   | sat r=6764850m θ=0 mdeg | debris_count=6
+[T=471000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=416 size_cm=15 dr_m=416 dtheta_mdeg=1 risk_confidence=0.9487
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=284 size_cm=8 dr_m=284 dtheta_mdeg=50 risk_confidence=0.9475
+  [risk-item] debris_id=3 class=WATCH proximity=15275 size_cm=25 dr_m=15150 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=521 size_cm=10 dr_m=521 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34730 size_cm=40 dr_m=34580 dtheta_mdeg=30000 risk_confidence=0.3500
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=472000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=416 id=2:prox=284 id=5:prox=521
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=334 id=1:prox_after=367 id=2:prox_after=334 id=5:prox_after=470
+[T=475000ms] T1 [PHYSICS]   | sat r=6764798m θ=0 mdeg | debris_count=6
+[T=480000ms] T1 [PHYSICS]   | sat r=6764798m θ=0 mdeg | debris_count=6
+[T=481000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=366 size_cm=15 dr_m=366 dtheta_mdeg=1 risk_confidence=0.9491
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=334 size_cm=8 dr_m=334 dtheta_mdeg=50 risk_confidence=0.9466
+  [risk-item] debris_id=3 class=WATCH proximity=15327 size_cm=25 dr_m=15202 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=469 size_cm=10 dr_m=469 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34770 size_cm=40 dr_m=34620 dtheta_mdeg=30000 risk_confidence=0.3511
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=482000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=366 id=2:prox=334 id=5:prox=469
+  [maneuver-action] type=none reason=no_improvement_found
+[T=483000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.4558
+
+[T=484000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0006C278 r=00673932 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.69% [CRC:B590 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00071098 r=00673965 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.65% [CRC:E094 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00075EB8 r=006738FE th=00000000 hr=3 dv=-3 dr=-1 cpu=78.61% [CRC:14B7 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=485000ms] T1 [PHYSICS]   | sat r=6764901m θ=0 mdeg | debris_count=6
+[T=490000ms] T1 [PHYSICS]   | sat r=6764901m θ=0 mdeg | debris_count=6
+[T=491000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=471 size_cm=15 dr_m=471 dtheta_mdeg=1 risk_confidence=0.9481
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=229 size_cm=8 dr_m=229 dtheta_mdeg=50 risk_confidence=0.9485
+  [risk-item] debris_id=3 class=WATCH proximity=15224 size_cm=25 dr_m=15099 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=572 size_cm=10 dr_m=572 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34655 size_cm=40 dr_m=34505 dtheta_mdeg=30000 risk_confidence=0.3480
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=492000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=471 id=2:prox=229 id=5:prox=572
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=278 id=1:prox_after=423 id=2:prox_after=278 id=5:prox_after=522
+[T=495000ms] T1 [PHYSICS]   | sat r=6764850m θ=0 mdeg | debris_count=6
+[T=500000ms] T1 [PHYSICS]   | sat r=6764850m θ=0 mdeg | debris_count=6
+[T=501000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=422 size_cm=15 dr_m=422 dtheta_mdeg=1 risk_confidence=0.9486
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=278 size_cm=8 dr_m=278 dtheta_mdeg=50 risk_confidence=0.9476
+  [risk-item] debris_id=3 class=WATCH proximity=15275 size_cm=25 dr_m=15150 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=521 size_cm=10 dr_m=521 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34694 size_cm=40 dr_m=34544 dtheta_mdeg=30000 risk_confidence=0.3490
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=502000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=422 id=2:prox=278 id=5:prox=521
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=328 id=1:prox_after=373 id=2:prox_after=328 id=5:prox_after=470
+[T=503000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.4768
+[T=505000ms] T1 [PHYSICS]   | sat r=6764798m θ=0 mdeg | debris_count=6
+[T=510000ms] T1 [PHYSICS]   | sat r=6764798m θ=0 mdeg | debris_count=6
+[T=511000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=372 size_cm=15 dr_m=372 dtheta_mdeg=1 risk_confidence=0.9491
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=328 size_cm=8 dr_m=328 dtheta_mdeg=50 risk_confidence=0.9467
+  [risk-item] debris_id=3 class=WATCH proximity=15327 size_cm=25 dr_m=15202 dtheta_mdeg=25000 risk_confidence=0.7615
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=469 size_cm=10 dr_m=469 dtheta_mdeg=0 risk_confidence=0.9458
+  [risk-item] debris_id=6 class=WATCH proximity=34734 size_cm=40 dr_m=34584 dtheta_mdeg=30000 risk_confidence=0.3501
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=512000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=372 id=2:prox=328 id=5:prox=469
+  [maneuver-action] type=none reason=no_improvement_found
+[T=515000ms] T1 [PHYSICS]   | sat r=6764901m θ=0 mdeg | debris_count=6
+[T=520000ms] T1 [PHYSICS]   | sat r=6764901m θ=0 mdeg | debris_count=6
+[T=521000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=477 size_cm=15 dr_m=477 dtheta_mdeg=1 risk_confidence=0.9481
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=223 size_cm=8 dr_m=223 dtheta_mdeg=50 risk_confidence=0.9486
+  [risk-item] debris_id=3 class=WATCH proximity=15224 size_cm=25 dr_m=15099 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=572 size_cm=10 dr_m=572 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34619 size_cm=40 dr_m=34469 dtheta_mdeg=30000 risk_confidence=0.3471
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=522000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=477 id=2:prox=223 id=5:prox=572
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=273 id=1:prox_after=428 id=2:prox_after=273 id=5:prox_after=521
+[T=523000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.4943
+[T=525000ms] T1 [PHYSICS]   | sat r=6764849m θ=0 mdeg | debris_count=6
+[T=530000ms] T1 [PHYSICS]   | sat r=6764849m θ=0 mdeg | debris_count=6
+[T=531000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=427 size_cm=15 dr_m=427 dtheta_mdeg=1 risk_confidence=0.9486
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=273 size_cm=8 dr_m=273 dtheta_mdeg=50 risk_confidence=0.9477
+  [risk-item] debris_id=3 class=WATCH proximity=15276 size_cm=25 dr_m=15151 dtheta_mdeg=25000 risk_confidence=0.7626
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=520 size_cm=10 dr_m=520 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34659 size_cm=40 dr_m=34509 dtheta_mdeg=30000 risk_confidence=0.3481
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=532000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=427 id=2:prox=273 id=5:prox=520
+  [maneuver-action] type=none reason=no_improvement_found
+[T=535000ms] T1 [PHYSICS]   | sat r=6764849m θ=0 mdeg | debris_count=6
+[T=540000ms] T1 [PHYSICS]   | sat r=6764952m θ=0 mdeg | debris_count=6
+[T=541000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=532 size_cm=15 dr_m=532 dtheta_mdeg=1 risk_confidence=0.9475
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=168 size_cm=8 dr_m=168 dtheta_mdeg=50 risk_confidence=0.9496
+  [risk-item] debris_id=3 class=WATCH proximity=15173 size_cm=25 dr_m=15048 dtheta_mdeg=25000 risk_confidence=0.7648
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=623 size_cm=10 dr_m=623 dtheta_mdeg=0 risk_confidence=0.9434
+  [risk-item] debris_id=6 class=WATCH proximity=34544 size_cm=40 dr_m=34394 dtheta_mdeg=30000 risk_confidence=0.3450
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=542000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=532 id=2:prox=168 id=5:prox=623
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=218 id=1:prox_after=483 id=2:prox_after=218 id=5:prox_after=572
+[T=543000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.5119
+
+[T=544000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0007ACD8 r=00673931 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.65% [CRC:F645 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0007FAF8 r=00673964 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.61% [CRC:EDA0 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00084918 r=00673997 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.58% [CRC:01CB G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=545000ms] T1 [PHYSICS]   | sat r=6764900m θ=0 mdeg | debris_count=6
+[T=550000ms] T1 [PHYSICS]   | sat r=6764900m θ=0 mdeg | debris_count=6
+[T=551000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=482 size_cm=15 dr_m=482 dtheta_mdeg=1 risk_confidence=0.9480
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=218 size_cm=8 dr_m=218 dtheta_mdeg=50 risk_confidence=0.9487
+  [risk-item] debris_id=3 class=WATCH proximity=15225 size_cm=25 dr_m=15100 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=571 size_cm=10 dr_m=571 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34584 size_cm=40 dr_m=34434 dtheta_mdeg=30000 risk_confidence=0.3461
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=552000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=482 id=2:prox=218 id=5:prox=571
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=268 id=1:prox_after=433 id=2:prox_after=268 id=5:prox_after=520
+[T=555000ms] T1 [PHYSICS]   | sat r=6764848m θ=0 mdeg | debris_count=6
+[T=560000ms] T1 [PHYSICS]   | sat r=6764848m θ=0 mdeg | debris_count=6
+[T=561000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=432 size_cm=15 dr_m=432 dtheta_mdeg=1 risk_confidence=0.9485
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=268 size_cm=8 dr_m=268 dtheta_mdeg=50 risk_confidence=0.9478
+  [risk-item] debris_id=3 class=WATCH proximity=15277 size_cm=25 dr_m=15152 dtheta_mdeg=25000 risk_confidence=0.7625
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=519 size_cm=10 dr_m=519 dtheta_mdeg=0 risk_confidence=0.9450
+  [risk-item] debris_id=6 class=WATCH proximity=34624 size_cm=40 dr_m=34474 dtheta_mdeg=30000 risk_confidence=0.3472
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=562000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=432 id=2:prox=268 id=5:prox=519
+  [maneuver-action] type=none reason=no_improvement_found
+[T=563000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.5329
+[T=565000ms] T1 [PHYSICS]   | sat r=6764952m θ=0 mdeg | debris_count=6
+[T=570000ms] T1 [PHYSICS]   | sat r=6764952m θ=0 mdeg | debris_count=6
+[T=571000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=538 size_cm=15 dr_m=538 dtheta_mdeg=1 risk_confidence=0.9475
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=162 size_cm=8 dr_m=162 dtheta_mdeg=50 risk_confidence=0.9498
+  [risk-item] debris_id=3 class=WATCH proximity=15173 size_cm=25 dr_m=15048 dtheta_mdeg=25000 risk_confidence=0.7648
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=623 size_cm=10 dr_m=623 dtheta_mdeg=0 risk_confidence=0.9434
+  [risk-item] debris_id=6 class=WATCH proximity=34508 size_cm=40 dr_m=34358 dtheta_mdeg=30000 risk_confidence=0.3441
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=572000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=538 id=2:prox=162 id=5:prox=623
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=212 id=1:prox_after=489 id=2:prox_after=212 id=5:prox_after=572
+[T=575000ms] T1 [PHYSICS]   | sat r=6764900m θ=0 mdeg | debris_count=6
+[T=580000ms] T1 [PHYSICS]   | sat r=6764900m θ=0 mdeg | debris_count=6
+[T=581000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=488 size_cm=15 dr_m=488 dtheta_mdeg=1 risk_confidence=0.9480
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=212 size_cm=8 dr_m=212 dtheta_mdeg=50 risk_confidence=0.9488
+  [risk-item] debris_id=3 class=WATCH proximity=15225 size_cm=25 dr_m=15100 dtheta_mdeg=25000 risk_confidence=0.7637
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=571 size_cm=10 dr_m=571 dtheta_mdeg=0 risk_confidence=0.9442
+  [risk-item] debris_id=6 class=WATCH proximity=34548 size_cm=40 dr_m=34398 dtheta_mdeg=30000 risk_confidence=0.3451
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=582000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=488 id=2:prox=212 id=5:prox=571
+  [maneuver-action] type=none reason=no_improvement_found
+[T=583000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.5504
+[T=585000ms] T1 [PHYSICS]   | sat r=6764900m θ=0 mdeg | debris_count=6
+[T=590000ms] T1 [PHYSICS]   | sat r=6765003m θ=0 mdeg | debris_count=6
+[T=591000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=593 size_cm=15 dr_m=593 dtheta_mdeg=1 risk_confidence=0.9469
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=107 size_cm=8 dr_m=107 dtheta_mdeg=50 risk_confidence=0.9507
+  [risk-item] debris_id=3 class=WATCH proximity=15122 size_cm=25 dr_m=14997 dtheta_mdeg=25000 risk_confidence=0.7659
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=674 size_cm=10 dr_m=674 dtheta_mdeg=0 risk_confidence=0.9426
+  [risk-item] debris_id=6 class=WATCH proximity=34433 size_cm=40 dr_m=34283 dtheta_mdeg=30000 risk_confidence=0.3421
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=592000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=593 id=2:prox=107 id=5:prox=674
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=157 id=1:prox_after=544 id=2:prox_after=157 id=5:prox_after=623
+[T=595000ms] T1 [PHYSICS]   | sat r=6764951m θ=0 mdeg | debris_count=6
+[T=600000ms] T1 [PHYSICS]   | sat r=6764951m θ=0 mdeg | debris_count=6
+[T=601000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=543 size_cm=15 dr_m=543 dtheta_mdeg=1 risk_confidence=0.9474
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=157 size_cm=8 dr_m=157 dtheta_mdeg=50 risk_confidence=0.9498
+  [risk-item] debris_id=3 class=WATCH proximity=15174 size_cm=25 dr_m=15049 dtheta_mdeg=25000 risk_confidence=0.7648
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=622 size_cm=10 dr_m=622 dtheta_mdeg=0 risk_confidence=0.9434
+  [risk-item] debris_id=6 class=WATCH proximity=34473 size_cm=40 dr_m=34323 dtheta_mdeg=30000 risk_confidence=0.3431
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=602000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=543 id=2:prox=157 id=5:prox=622
+  [maneuver-action] type=none reason=no_improvement_found
+[T=603000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.5680
+
+[T=604000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00089738 r=00673930 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.61% [CRC:58EF G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0008E558 r=00673964 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.58% [CRC:634D G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00093378 r=00673997 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.55% [CRC:3B43 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=605000ms] T1 [PHYSICS]   | sat r=6764951m θ=0 mdeg | debris_count=6
+[T=610000ms] T1 [PHYSICS]   | sat r=6765054m θ=0 mdeg | debris_count=6
+[T=611000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=648 size_cm=15 dr_m=648 dtheta_mdeg=1 risk_confidence=0.9464
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=52 size_cm=8 dr_m=52 dtheta_mdeg=50 risk_confidence=0.9517
+  [risk-item] debris_id=3 class=WATCH proximity=15071 size_cm=25 dr_m=14946 dtheta_mdeg=25000 risk_confidence=0.7670
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=725 size_cm=10 dr_m=725 dtheta_mdeg=0 risk_confidence=0.9417
+  [risk-item] debris_id=6 class=WATCH proximity=34358 size_cm=40 dr_m=34208 dtheta_mdeg=30000 risk_confidence=0.3401
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=612000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=648 id=2:prox=52 id=5:prox=725
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=102 id=1:prox_after=599 id=2:prox_after=102 id=5:prox_after=674
+[T=615000ms] T1 [PHYSICS]   | sat r=6765002m θ=0 mdeg | debris_count=6
+[T=620000ms] T1 [PHYSICS]   | sat r=6765002m θ=0 mdeg | debris_count=6
+[T=621000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=598 size_cm=15 dr_m=598 dtheta_mdeg=1 risk_confidence=0.9469
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=102 size_cm=8 dr_m=102 dtheta_mdeg=50 risk_confidence=0.9508
+  [risk-item] debris_id=3 class=WATCH proximity=15123 size_cm=25 dr_m=14998 dtheta_mdeg=25000 risk_confidence=0.7659
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=673 size_cm=10 dr_m=673 dtheta_mdeg=0 risk_confidence=0.9426
+  [risk-item] debris_id=6 class=WATCH proximity=34398 size_cm=40 dr_m=34248 dtheta_mdeg=30000 risk_confidence=0.3412
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=622000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=598 id=2:prox=102 id=5:prox=673
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=151 id=1:prox_after=550 id=2:prox_after=151 id=5:prox_after=623
+[T=623000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.5890
+[T=625000ms] T1 [PHYSICS]   | sat r=6764951m θ=0 mdeg | debris_count=6
+[T=630000ms] T1 [PHYSICS]   | sat r=6764951m θ=0 mdeg | debris_count=6
+[T=631000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=549 size_cm=15 dr_m=549 dtheta_mdeg=1 risk_confidence=0.9474
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=151 size_cm=8 dr_m=151 dtheta_mdeg=50 risk_confidence=0.9500
+  [risk-item] debris_id=3 class=WATCH proximity=15174 size_cm=25 dr_m=15049 dtheta_mdeg=25000 risk_confidence=0.7648
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=622 size_cm=10 dr_m=622 dtheta_mdeg=0 risk_confidence=0.9434
+  [risk-item] debris_id=6 class=WATCH proximity=34437 size_cm=40 dr_m=34287 dtheta_mdeg=30000 risk_confidence=0.3422
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=632000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=549 id=2:prox=151 id=5:prox=622
+  [maneuver-action] type=none reason=no_improvement_found
+[T=635000ms] T1 [PHYSICS]   | sat r=6765054m θ=0 mdeg | debris_count=6
+[T=640000ms] T1 [PHYSICS]   | sat r=6765054m θ=0 mdeg | debris_count=6
+[T=641000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=654 size_cm=15 dr_m=654 dtheta_mdeg=1 risk_confidence=0.9463
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=46 size_cm=8 dr_m=46 dtheta_mdeg=50 risk_confidence=0.9518
+  [risk-item] debris_id=3 class=WATCH proximity=15071 size_cm=25 dr_m=14946 dtheta_mdeg=25000 risk_confidence=0.7670
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=725 size_cm=10 dr_m=725 dtheta_mdeg=0 risk_confidence=0.9417
+  [risk-item] debris_id=6 class=WATCH proximity=34322 size_cm=40 dr_m=34172 dtheta_mdeg=30000 risk_confidence=0.3392
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=642000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=654 id=2:prox=46 id=5:prox=725
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=96 id=1:prox_after=605 id=2:prox_after=96 id=5:prox_after=674
+[T=643000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=3 energy_mj=0.6065
+[T=645000ms] T1 [PHYSICS]   | sat r=6765002m θ=0 mdeg | debris_count=6
+[T=650000ms] T1 [PHYSICS]   | sat r=6765002m θ=0 mdeg | debris_count=6
+[T=651000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=604 size_cm=15 dr_m=604 dtheta_mdeg=1 risk_confidence=0.9468
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=96 size_cm=8 dr_m=96 dtheta_mdeg=50 risk_confidence=0.9509
+  [risk-item] debris_id=3 class=WATCH proximity=15123 size_cm=25 dr_m=14998 dtheta_mdeg=25000 risk_confidence=0.7659
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=673 size_cm=10 dr_m=673 dtheta_mdeg=0 risk_confidence=0.9426
+  [risk-item] debris_id=6 class=WATCH proximity=34362 size_cm=40 dr_m=34212 dtheta_mdeg=30000 risk_confidence=0.3402
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=652000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=604 id=2:prox=96 id=5:prox=673
+  [maneuver-action] type=none reason=no_improvement_found
+[T=655000ms] T1 [PHYSICS]   | sat r=6765105m θ=0 mdeg | debris_count=6
+[T=660000ms] T1 [PHYSICS]   | sat r=6765105m θ=0 mdeg | debris_count=6
+[T=661000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=709 size_cm=15 dr_m=709 dtheta_mdeg=1 risk_confidence=0.9458
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=9 size_cm=8 dr_m=9 dtheta_mdeg=50 risk_confidence=0.9524
+  [risk-item] debris_id=3 class=WATCH proximity=15020 size_cm=25 dr_m=14895 dtheta_mdeg=25000 risk_confidence=0.7681
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=776 size_cm=10 dr_m=776 dtheta_mdeg=0 risk_confidence=0.9409
+  [risk-item] debris_id=6 class=WATCH proximity=34247 size_cm=40 dr_m=34097 dtheta_mdeg=30000 risk_confidence=0.3372
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=662000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=709 id=2:prox=9 id=5:prox=776
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=63 id=1:prox_after=764 id=2:prox_after=63 id=5:prox_after=829
+[T=663000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=3 energy_mj=0.6241
+
+[T=664000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00098198 r=006739C9 th=00000000 hr=3 dv=-3 dr=-1 cpu=78.58% [CRC:B2B8 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0009CFB8 r=006739FD th=00000000 hr=3 dv=-3 dr=-1 cpu=78.55% [CRC:6735 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000A1DD8 r=00673A30 th=00000000 hr=3 dv=3 dr=-1 cpu=78.53% [CRC:3EB7 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=665000ms] T1 [PHYSICS]   | sat r=6765157m θ=0 mdeg | debris_count=6
+[T=670000ms] T1 [PHYSICS]   | sat r=6765157m θ=0 mdeg | debris_count=6
+[T=671000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=763 size_cm=15 dr_m=763 dtheta_mdeg=1 risk_confidence=0.9452
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=63 size_cm=8 dr_m=63 dtheta_mdeg=50 risk_confidence=0.9515
+  [risk-item] debris_id=3 class=WATCH proximity=14968 size_cm=25 dr_m=14843 dtheta_mdeg=25000 risk_confidence=0.7692
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=828 size_cm=10 dr_m=828 dtheta_mdeg=0 risk_confidence=0.9400
+  [risk-item] debris_id=6 class=WATCH proximity=34183 size_cm=40 dr_m=34033 dtheta_mdeg=30000 risk_confidence=0.3355
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=672000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=763 id=2:prox=63 id=5:prox=828
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=220 id=1:prox_after=921 id=2:prox_after=220 id=5:prox_after=984
+[T=675000ms] T1 [PHYSICS]   | sat r=6765209m θ=0 mdeg | debris_count=6
+[T=680000ms] T1 [PHYSICS]   | sat r=6765312m θ=0 mdeg | debris_count=6
+[T=681000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=920 size_cm=15 dr_m=920 dtheta_mdeg=1 risk_confidence=0.9435
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=220 size_cm=8 dr_m=220 dtheta_mdeg=50 risk_confidence=0.9487
+  [risk-item] debris_id=3 class=WATCH proximity=14813 size_cm=25 dr_m=14688 dtheta_mdeg=25000 risk_confidence=0.7725
+  [risk-item] debris_id=5 class=HIGH-RISK proximity=983 size_cm=10 dr_m=983 dtheta_mdeg=0 risk_confidence=0.9373
+  [risk-item] debris_id=6 class=WATCH proximity=34016 size_cm=40 dr_m=33866 dtheta_mdeg=30000 risk_confidence=0.3312
+  [risk-summary] high_risk=3 watch=2 safe=1
+[T=682000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=3 id=1:prox=920 id=2:prox=220 id=5:prox=983
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=274 id=1:prox_after=975 id=2:prox_after=274 id=5:prox_after=1036
+[T=683000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=3 energy_mj=0.6451
+[T=685000ms] T1 [PHYSICS]   | sat r=6765364m θ=0 mdeg | debris_count=6
+[T=690000ms] T1 [PHYSICS]   | sat r=6765364m θ=0 mdeg | debris_count=6
+[T=691000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=974 size_cm=15 dr_m=974 dtheta_mdeg=1 risk_confidence=0.9429
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=274 size_cm=8 dr_m=274 dtheta_mdeg=50 risk_confidence=0.9477
+  [risk-item] debris_id=3 class=WATCH proximity=14761 size_cm=25 dr_m=14636 dtheta_mdeg=25000 risk_confidence=0.7736
+  [risk-item] debris_id=5 class=WATCH proximity=1035 size_cm=10 dr_m=1035 dtheta_mdeg=0 risk_confidence=0.9364
+  [risk-item] debris_id=6 class=WATCH proximity=33952 size_cm=40 dr_m=33802 dtheta_mdeg=30000 risk_confidence=0.3295
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=692000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=974 id=2:prox=274
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=432 id=1:prox_after=1133 id=2:prox_after=432
+[T=695000ms] T1 [PHYSICS]   | sat r=6765416m θ=0 mdeg | debris_count=6
+[T=700000ms] T1 [PHYSICS]   | sat r=6765520m θ=0 mdeg | debris_count=6
+[T=701000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=1132 size_cm=15 dr_m=1132 dtheta_mdeg=1 risk_confidence=0.9412
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=432 size_cm=8 dr_m=432 dtheta_mdeg=50 risk_confidence=0.9447
+  [risk-item] debris_id=3 class=WATCH proximity=14605 size_cm=25 dr_m=14480 dtheta_mdeg=25000 risk_confidence=0.7768
+  [risk-item] debris_id=5 class=WATCH proximity=1191 size_cm=10 dr_m=1191 dtheta_mdeg=0 risk_confidence=0.9335
+  [risk-item] debris_id=6 class=WATCH proximity=33784 size_cm=40 dr_m=33634 dtheta_mdeg=30000 risk_confidence=0.3251
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=702000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=1132 id=2:prox=432
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=486 id=1:prox_after=1187 id=2:prox_after=486
+[T=703000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=2 energy_mj=0.6626
+[T=705000ms] T1 [PHYSICS]   | sat r=6765572m θ=0 mdeg | debris_count=6
+[T=710000ms] T1 [PHYSICS]   | sat r=6765572m θ=0 mdeg | debris_count=6
+[T=711000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=1186 size_cm=15 dr_m=1186 dtheta_mdeg=1 risk_confidence=0.9406
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=486 size_cm=8 dr_m=486 dtheta_mdeg=50 risk_confidence=0.9436
+  [risk-item] debris_id=3 class=WATCH proximity=14553 size_cm=25 dr_m=14428 dtheta_mdeg=25000 risk_confidence=0.7779
+  [risk-item] debris_id=5 class=WATCH proximity=1243 size_cm=10 dr_m=1243 dtheta_mdeg=0 risk_confidence=0.9326
+  [risk-item] debris_id=6 class=WATCH proximity=33720 size_cm=40 dr_m=33570 dtheta_mdeg=30000 risk_confidence=0.3235
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=712000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=1186 id=2:prox=486
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=643 id=1:prox_after=1344 id=2:prox_after=643
+[T=715000ms] T1 [PHYSICS]   | sat r=6765623m θ=0 mdeg | debris_count=6
+[T=720000ms] T1 [PHYSICS]   | sat r=6765727m θ=0 mdeg | debris_count=6
+[T=721000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=1343 size_cm=15 dr_m=1343 dtheta_mdeg=1 risk_confidence=0.9388
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=643 size_cm=8 dr_m=643 dtheta_mdeg=50 risk_confidence=0.9404
+  [risk-item] debris_id=3 class=WATCH proximity=14398 size_cm=25 dr_m=14273 dtheta_mdeg=25000 risk_confidence=0.7811
+  [risk-item] debris_id=5 class=WATCH proximity=1398 size_cm=10 dr_m=1398 dtheta_mdeg=0 risk_confidence=0.9296
+  [risk-item] debris_id=6 class=WATCH proximity=33553 size_cm=40 dr_m=33403 dtheta_mdeg=30000 risk_confidence=0.3192
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=722000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=1343 id=2:prox=643
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=697 id=1:prox_after=1398 id=2:prox_after=697
+[T=723000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=2 energy_mj=0.6802
+
+[T=724000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000A6BF8 r=00673AFF th=00000000 hr=3 dv=3 dr=-1 cpu=78.55% [CRC:B4A6 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000ABA18 r=00673BCF th=00000000 hr=2 dv=3 dr=-1 cpu=78.53% [CRC:3D54 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000B0838 r=00673C9E th=00000000 hr=2 dv=3 dr=-1 cpu=78.51% [CRC:FB96 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=725000ms] T1 [PHYSICS]   | sat r=6765779m θ=0 mdeg | debris_count=6
+[T=730000ms] T1 [PHYSICS]   | sat r=6765779m θ=0 mdeg | debris_count=6
+[T=731000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=1397 size_cm=15 dr_m=1397 dtheta_mdeg=1 risk_confidence=0.9382
+  [risk-item] debris_id=2 class=HIGH-RISK proximity=697 size_cm=8 dr_m=697 dtheta_mdeg=50 risk_confidence=0.9393
+  [risk-item] debris_id=3 class=WATCH proximity=14346 size_cm=25 dr_m=14221 dtheta_mdeg=25000 risk_confidence=0.7822
+  [risk-item] debris_id=5 class=WATCH proximity=1450 size_cm=10 dr_m=1450 dtheta_mdeg=0 risk_confidence=0.9286
+  [risk-item] debris_id=6 class=WATCH proximity=33489 size_cm=40 dr_m=33339 dtheta_mdeg=30000 risk_confidence=0.3176
+  [risk-summary] high_risk=2 watch=3 safe=1
+[T=732000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=1397 id=2:prox=697
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=854 id=1:prox_after=1555 id=2:prox_after=854
+[T=735000ms] T1 [PHYSICS]   | sat r=6765831m θ=0 mdeg | debris_count=6
+[T=740000ms] T1 [PHYSICS]   | sat r=6765934m θ=0 mdeg | debris_count=6
+[T=741000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1554 size_cm=15 dr_m=1554 dtheta_mdeg=1 risk_confidence=0.9364
+  [risk-item] debris_id=2 class=WATCH proximity=854 size_cm=8 dr_m=854 dtheta_mdeg=50 risk_confidence=0.9358
+  [risk-item] debris_id=3 class=WATCH proximity=14191 size_cm=25 dr_m=14066 dtheta_mdeg=25000 risk_confidence=0.7853
+  [risk-item] debris_id=5 class=WATCH proximity=1605 size_cm=10 dr_m=1605 dtheta_mdeg=0 risk_confidence=0.9254
+  [risk-item] debris_id=6 class=WATCH proximity=33322 size_cm=40 dr_m=33172 dtheta_mdeg=30000 risk_confidence=0.3134
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=743000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.6992
+[T=745000ms] T1 [PHYSICS]   | sat r=6765934m θ=0 mdeg | debris_count=6
+[T=750000ms] T1 [PHYSICS]   | sat r=6765934m θ=0 mdeg | debris_count=6
+[T=751000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1556 size_cm=15 dr_m=1556 dtheta_mdeg=1 risk_confidence=0.9364
+  [risk-item] debris_id=2 class=WATCH proximity=856 size_cm=8 dr_m=856 dtheta_mdeg=50 risk_confidence=0.9358
+  [risk-item] debris_id=3 class=WATCH proximity=14191 size_cm=25 dr_m=14066 dtheta_mdeg=25000 risk_confidence=0.7853
+  [risk-item] debris_id=5 class=WATCH proximity=1605 size_cm=10 dr_m=1605 dtheta_mdeg=0 risk_confidence=0.9254
+  [risk-item] debris_id=6 class=WATCH proximity=33310 size_cm=40 dr_m=33160 dtheta_mdeg=30000 risk_confidence=0.3130
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=755000ms] T1 [PHYSICS]   | sat r=6765934m θ=0 mdeg | debris_count=6
+[T=760000ms] T1 [PHYSICS]   | sat r=6766037m θ=0 mdeg | debris_count=6
+[T=761000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1661 size_cm=15 dr_m=1661 dtheta_mdeg=1 risk_confidence=0.9351
+  [risk-item] debris_id=2 class=WATCH proximity=961 size_cm=8 dr_m=961 dtheta_mdeg=50 risk_confidence=0.9334
+  [risk-item] debris_id=3 class=WATCH proximity=14088 size_cm=25 dr_m=13963 dtheta_mdeg=25000 risk_confidence=0.7874
+  [risk-item] debris_id=5 class=WATCH proximity=1708 size_cm=10 dr_m=1708 dtheta_mdeg=0 risk_confidence=0.9233
+  [risk-item] debris_id=6 class=WATCH proximity=33195 size_cm=40 dr_m=33045 dtheta_mdeg=30000 risk_confidence=0.3102
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=763000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.7129
+[T=765000ms] T1 [PHYSICS]   | sat r=6766037m θ=0 mdeg | debris_count=6
+[T=770000ms] T1 [PHYSICS]   | sat r=6766037m θ=0 mdeg | debris_count=6
+[T=771000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1663 size_cm=15 dr_m=1663 dtheta_mdeg=1 risk_confidence=0.9351
+  [risk-item] debris_id=2 class=WATCH proximity=963 size_cm=8 dr_m=963 dtheta_mdeg=50 risk_confidence=0.9333
+  [risk-item] debris_id=3 class=WATCH proximity=14088 size_cm=25 dr_m=13963 dtheta_mdeg=25000 risk_confidence=0.7874
+  [risk-item] debris_id=5 class=WATCH proximity=1708 size_cm=10 dr_m=1708 dtheta_mdeg=0 risk_confidence=0.9233
+  [risk-item] debris_id=6 class=WATCH proximity=33183 size_cm=40 dr_m=33033 dtheta_mdeg=30000 risk_confidence=0.3099
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=775000ms] T1 [PHYSICS]   | sat r=6766037m θ=0 mdeg | debris_count=6
+[T=780000ms] T1 [PHYSICS]   | sat r=6766141m θ=0 mdeg | debris_count=6
+[T=781000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1769 size_cm=15 dr_m=1769 dtheta_mdeg=1 risk_confidence=0.9338
+  [risk-item] debris_id=2 class=WATCH proximity=1069 size_cm=8 dr_m=1069 dtheta_mdeg=50 risk_confidence=0.9308
+  [risk-item] debris_id=3 class=WATCH proximity=13984 size_cm=25 dr_m=13859 dtheta_mdeg=25000 risk_confidence=0.7895
+  [risk-item] debris_id=5 class=WATCH proximity=1812 size_cm=10 dr_m=1812 dtheta_mdeg=0 risk_confidence=0.9210
+  [risk-item] debris_id=6 class=WATCH proximity=33067 size_cm=40 dr_m=32917 dtheta_mdeg=30000 risk_confidence=0.3069
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=783000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.7265
+
+[T=784000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000B5658 r=00673D6E th=00000000 hr=0 dv=3 dr=-1 cpu=78.47% [CRC:8BEB G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000BA478 r=00673DD5 th=00000000 hr=0 dv=0 dr=0 cpu=78.32% [CRC:DBB9 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000BF298 r=00673E3D th=00000000 hr=0 dv=0 dr=0 cpu=78.18% [CRC:8636 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=785000ms] T1 [PHYSICS]   | sat r=6766141m θ=0 mdeg | debris_count=6
+[T=790000ms] T1 [PHYSICS]   | sat r=6766141m θ=0 mdeg | debris_count=6
+[T=791000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1771 size_cm=15 dr_m=1771 dtheta_mdeg=1 risk_confidence=0.9338
+  [risk-item] debris_id=2 class=WATCH proximity=1071 size_cm=8 dr_m=1071 dtheta_mdeg=50 risk_confidence=0.9308
+  [risk-item] debris_id=3 class=WATCH proximity=13984 size_cm=25 dr_m=13859 dtheta_mdeg=25000 risk_confidence=0.7895
+  [risk-item] debris_id=5 class=WATCH proximity=1812 size_cm=10 dr_m=1812 dtheta_mdeg=0 risk_confidence=0.9210
+  [risk-item] debris_id=6 class=WATCH proximity=33055 size_cm=40 dr_m=32905 dtheta_mdeg=30000 risk_confidence=0.3067
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=795000ms] T1 [PHYSICS]   | sat r=6766244m θ=0 mdeg | debris_count=6
+[T=800000ms] T1 [PHYSICS]   | sat r=6766244m θ=0 mdeg | debris_count=6
+[T=801000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1876 size_cm=15 dr_m=1876 dtheta_mdeg=1 risk_confidence=0.9324
+  [risk-item] debris_id=2 class=WATCH proximity=1176 size_cm=8 dr_m=1176 dtheta_mdeg=50 risk_confidence=0.9282
+  [risk-item] debris_id=3 class=WATCH proximity=13881 size_cm=25 dr_m=13756 dtheta_mdeg=25000 risk_confidence=0.7915
+  [risk-item] debris_id=5 class=WATCH proximity=1915 size_cm=10 dr_m=1915 dtheta_mdeg=0 risk_confidence=0.9188
+  [risk-item] debris_id=6 class=WATCH proximity=32940 size_cm=40 dr_m=32790 dtheta_mdeg=30000 risk_confidence=0.3038
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=803000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.7436
+[T=805000ms] T1 [PHYSICS]   | sat r=6766244m θ=0 mdeg | debris_count=6
+[T=810000ms] T1 [PHYSICS]   | sat r=6766244m θ=0 mdeg | debris_count=6
+[T=811000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1878 size_cm=15 dr_m=1878 dtheta_mdeg=1 risk_confidence=0.9324
+  [risk-item] debris_id=2 class=WATCH proximity=1178 size_cm=8 dr_m=1178 dtheta_mdeg=50 risk_confidence=0.9281
+  [risk-item] debris_id=3 class=WATCH proximity=13881 size_cm=25 dr_m=13756 dtheta_mdeg=25000 risk_confidence=0.7915
+  [risk-item] debris_id=5 class=WATCH proximity=1915 size_cm=10 dr_m=1915 dtheta_mdeg=0 risk_confidence=0.9188
+  [risk-item] debris_id=6 class=WATCH proximity=32928 size_cm=40 dr_m=32778 dtheta_mdeg=30000 risk_confidence=0.3035
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=815000ms] T1 [PHYSICS]   | sat r=6766347m θ=0 mdeg | debris_count=6
+[T=820000ms] T1 [PHYSICS]   | sat r=6766347m θ=0 mdeg | debris_count=6
+[T=821000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1983 size_cm=15 dr_m=1983 dtheta_mdeg=1 risk_confidence=0.9311
+  [risk-item] debris_id=2 class=WATCH proximity=1283 size_cm=8 dr_m=1283 dtheta_mdeg=50 risk_confidence=0.9254
+  [risk-item] debris_id=3 class=WATCH proximity=13778 size_cm=25 dr_m=13653 dtheta_mdeg=25000 risk_confidence=0.7936
+  [risk-item] debris_id=5 class=WATCH proximity=2018 size_cm=10 dr_m=2018 dtheta_mdeg=0 risk_confidence=0.9164
+  [risk-item] debris_id=6 class=WATCH proximity=32813 size_cm=40 dr_m=32663 dtheta_mdeg=30000 risk_confidence=0.3006
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=823000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.7573
+[T=825000ms] T1 [PHYSICS]   | sat r=6766347m θ=0 mdeg | debris_count=6
+[T=830000ms] T1 [PHYSICS]   | sat r=6766347m θ=0 mdeg | debris_count=6
+[T=831000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=1985 size_cm=15 dr_m=1985 dtheta_mdeg=1 risk_confidence=0.9311
+  [risk-item] debris_id=2 class=WATCH proximity=1285 size_cm=8 dr_m=1285 dtheta_mdeg=50 risk_confidence=0.9254
+  [risk-item] debris_id=3 class=WATCH proximity=13778 size_cm=25 dr_m=13653 dtheta_mdeg=25000 risk_confidence=0.7936
+  [risk-item] debris_id=5 class=WATCH proximity=2018 size_cm=10 dr_m=2018 dtheta_mdeg=0 risk_confidence=0.9164
+  [risk-item] debris_id=6 class=WATCH proximity=32801 size_cm=40 dr_m=32651 dtheta_mdeg=30000 risk_confidence=0.3004
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=835000ms] T1 [PHYSICS]   | sat r=6766451m θ=0 mdeg | debris_count=6
+[T=840000ms] T1 [PHYSICS]   | sat r=6766451m θ=0 mdeg | debris_count=6
+[T=841000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2091 size_cm=15 dr_m=2091 dtheta_mdeg=1 risk_confidence=0.9297
+  [risk-item] debris_id=2 class=WATCH proximity=1391 size_cm=8 dr_m=1391 dtheta_mdeg=50 risk_confidence=0.9226
+  [risk-item] debris_id=3 class=WATCH proximity=13674 size_cm=25 dr_m=13549 dtheta_mdeg=25000 risk_confidence=0.7956
+  [risk-item] debris_id=5 class=WATCH proximity=2122 size_cm=10 dr_m=2122 dtheta_mdeg=0 risk_confidence=0.9140
+  [risk-item] debris_id=6 class=WATCH proximity=32685 size_cm=40 dr_m=32535 dtheta_mdeg=30000 risk_confidence=0.2975
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=843000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.7709
+
+[T=844000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000C40B8 r=00673EA4 th=00000000 hr=0 dv=0 dr=0 cpu=78.08% [CRC:4A09 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000C8ED8 r=00673F0B th=00000000 hr=0 dv=0 dr=0 cpu=77.95% [CRC:42EF G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000CDCF8 r=00673F73 th=00000000 hr=0 dv=0 dr=0 cpu=77.83% [CRC:B4E5 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=845000ms] T1 [PHYSICS]   | sat r=6766451m θ=0 mdeg | debris_count=6
+[T=850000ms] T1 [PHYSICS]   | sat r=6766554m θ=0 mdeg | debris_count=6
+[T=851000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2196 size_cm=15 dr_m=2196 dtheta_mdeg=1 risk_confidence=0.9283
+  [risk-item] debris_id=2 class=WATCH proximity=1496 size_cm=8 dr_m=1496 dtheta_mdeg=50 risk_confidence=0.9198
+  [risk-item] debris_id=3 class=WATCH proximity=13571 size_cm=25 dr_m=13446 dtheta_mdeg=25000 risk_confidence=0.7976
+  [risk-item] debris_id=5 class=WATCH proximity=2225 size_cm=10 dr_m=2225 dtheta_mdeg=0 risk_confidence=0.9115
+  [risk-item] debris_id=6 class=WATCH proximity=32570 size_cm=40 dr_m=32420 dtheta_mdeg=30000 risk_confidence=0.2947
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=855000ms] T1 [PHYSICS]   | sat r=6766554m θ=0 mdeg | debris_count=6
+[T=860000ms] T1 [PHYSICS]   | sat r=6766554m θ=0 mdeg | debris_count=6
+[T=861000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2198 size_cm=15 dr_m=2198 dtheta_mdeg=1 risk_confidence=0.9283
+  [risk-item] debris_id=2 class=WATCH proximity=1498 size_cm=8 dr_m=1498 dtheta_mdeg=50 risk_confidence=0.9197
+  [risk-item] debris_id=3 class=WATCH proximity=13571 size_cm=25 dr_m=13446 dtheta_mdeg=25000 risk_confidence=0.7976
+  [risk-item] debris_id=5 class=WATCH proximity=2225 size_cm=10 dr_m=2225 dtheta_mdeg=0 risk_confidence=0.9115
+  [risk-item] debris_id=6 class=WATCH proximity=32558 size_cm=40 dr_m=32408 dtheta_mdeg=30000 risk_confidence=0.2944
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=863000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.7880
+[T=865000ms] T1 [PHYSICS]   | sat r=6766554m θ=0 mdeg | debris_count=6
+[T=870000ms] T1 [PHYSICS]   | sat r=6766657m θ=0 mdeg | debris_count=6
+[T=871000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2303 size_cm=15 dr_m=2303 dtheta_mdeg=1 risk_confidence=0.9268
+  [risk-item] debris_id=2 class=WATCH proximity=1603 size_cm=8 dr_m=1603 dtheta_mdeg=50 risk_confidence=0.9167
+  [risk-item] debris_id=3 class=WATCH proximity=13468 size_cm=25 dr_m=13343 dtheta_mdeg=25000 risk_confidence=0.7996
+  [risk-item] debris_id=5 class=WATCH proximity=2328 size_cm=10 dr_m=2328 dtheta_mdeg=0 risk_confidence=0.9090
+  [risk-item] debris_id=6 class=WATCH proximity=32443 size_cm=40 dr_m=32293 dtheta_mdeg=30000 risk_confidence=0.2915
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=875000ms] T1 [PHYSICS]   | sat r=6766657m θ=0 mdeg | debris_count=6
+[T=880000ms] T1 [PHYSICS]   | sat r=6766657m θ=0 mdeg | debris_count=6
+[T=881000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2305 size_cm=15 dr_m=2305 dtheta_mdeg=1 risk_confidence=0.9268
+  [risk-item] debris_id=2 class=WATCH proximity=1605 size_cm=8 dr_m=1605 dtheta_mdeg=50 risk_confidence=0.9167
+  [risk-item] debris_id=3 class=WATCH proximity=13468 size_cm=25 dr_m=13343 dtheta_mdeg=25000 risk_confidence=0.7996
+  [risk-item] debris_id=5 class=WATCH proximity=2328 size_cm=10 dr_m=2328 dtheta_mdeg=0 risk_confidence=0.9090
+  [risk-item] debris_id=6 class=WATCH proximity=32431 size_cm=40 dr_m=32281 dtheta_mdeg=30000 risk_confidence=0.2913
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=883000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.8017
+[T=885000ms] T1 [PHYSICS]   | sat r=6766760m θ=0 mdeg | debris_count=6
+[T=890000ms] T1 [PHYSICS]   | sat r=6766760m θ=0 mdeg | debris_count=6
+[T=891000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2410 size_cm=15 dr_m=2410 dtheta_mdeg=1 risk_confidence=0.9254
+  [risk-item] debris_id=2 class=WATCH proximity=1710 size_cm=8 dr_m=1710 dtheta_mdeg=50 risk_confidence=0.9136
+  [risk-item] debris_id=3 class=WATCH proximity=13365 size_cm=25 dr_m=13240 dtheta_mdeg=25000 risk_confidence=0.8016
+  [risk-item] debris_id=5 class=WATCH proximity=2431 size_cm=10 dr_m=2431 dtheta_mdeg=0 risk_confidence=0.9064
+  [risk-item] debris_id=6 class=WATCH proximity=32316 size_cm=40 dr_m=32166 dtheta_mdeg=30000 risk_confidence=0.2885
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=895000ms] T1 [PHYSICS]   | sat r=6766760m θ=0 mdeg | debris_count=6
+[T=900000ms] T1 [PHYSICS]   | sat r=6766760m θ=0 mdeg | debris_count=6
+[T=901000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2412 size_cm=15 dr_m=2412 dtheta_mdeg=1 risk_confidence=0.9254
+  [risk-item] debris_id=2 class=WATCH proximity=1712 size_cm=8 dr_m=1712 dtheta_mdeg=50 risk_confidence=0.9136
+  [risk-item] debris_id=3 class=WATCH proximity=13365 size_cm=25 dr_m=13240 dtheta_mdeg=25000 risk_confidence=0.8016
+  [risk-item] debris_id=5 class=WATCH proximity=2431 size_cm=10 dr_m=2431 dtheta_mdeg=0 risk_confidence=0.9064
+  [risk-item] debris_id=6 class=WATCH proximity=32304 size_cm=40 dr_m=32154 dtheta_mdeg=30000 risk_confidence=0.2882
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=903000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.8153
+
+[T=904000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000D2B18 r=00673FDA th=00000000 hr=0 dv=0 dr=0 cpu=77.75% [CRC:2769 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000D7938 r=00674041 th=00000000 hr=0 dv=0 dr=0 cpu=77.64% [CRC:A628 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000DC758 r=006740A8 th=00000000 hr=0 dv=0 dr=0 cpu=77.53% [CRC:36C4 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=905000ms] T1 [PHYSICS]   | sat r=6766864m θ=0 mdeg | debris_count=6
+[T=910000ms] T1 [PHYSICS]   | sat r=6766864m θ=0 mdeg | debris_count=6
+[T=911000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2518 size_cm=15 dr_m=2518 dtheta_mdeg=1 risk_confidence=0.9239
+  [risk-item] debris_id=2 class=WATCH proximity=1818 size_cm=8 dr_m=1818 dtheta_mdeg=50 risk_confidence=0.9104
+  [risk-item] debris_id=3 class=WATCH proximity=13261 size_cm=25 dr_m=13136 dtheta_mdeg=25000 risk_confidence=0.8036
+  [risk-item] debris_id=5 class=WATCH proximity=2535 size_cm=10 dr_m=2535 dtheta_mdeg=0 risk_confidence=0.9037
+  [risk-item] debris_id=6 class=WATCH proximity=32188 size_cm=40 dr_m=32038 dtheta_mdeg=30000 risk_confidence=0.2854
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=915000ms] T1 [PHYSICS]   | sat r=6766864m θ=0 mdeg | debris_count=6
+[T=920000ms] T1 [PHYSICS]   | sat r=6766967m θ=0 mdeg | debris_count=6
+[T=921000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2623 size_cm=15 dr_m=2623 dtheta_mdeg=1 risk_confidence=0.9224
+  [risk-item] debris_id=2 class=WATCH proximity=1923 size_cm=8 dr_m=1923 dtheta_mdeg=50 risk_confidence=0.9071
+  [risk-item] debris_id=3 class=WATCH proximity=13158 size_cm=25 dr_m=13033 dtheta_mdeg=25000 risk_confidence=0.8055
+  [risk-item] debris_id=5 class=WATCH proximity=2638 size_cm=10 dr_m=2638 dtheta_mdeg=0 risk_confidence=0.9010
+  [risk-item] debris_id=6 class=WATCH proximity=32073 size_cm=40 dr_m=31923 dtheta_mdeg=30000 risk_confidence=0.2827
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=923000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.8324
+[T=925000ms] T1 [PHYSICS]   | sat r=6766967m θ=0 mdeg | debris_count=6
+[T=930000ms] T1 [PHYSICS]   | sat r=6766967m θ=0 mdeg | debris_count=6
+[T=931000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2625 size_cm=15 dr_m=2625 dtheta_mdeg=1 risk_confidence=0.9224
+  [risk-item] debris_id=2 class=WATCH proximity=1925 size_cm=8 dr_m=1925 dtheta_mdeg=50 risk_confidence=0.9070
+  [risk-item] debris_id=3 class=WATCH proximity=13158 size_cm=25 dr_m=13033 dtheta_mdeg=25000 risk_confidence=0.8055
+  [risk-item] debris_id=5 class=WATCH proximity=2638 size_cm=10 dr_m=2638 dtheta_mdeg=0 risk_confidence=0.9010
+  [risk-item] debris_id=6 class=WATCH proximity=32061 size_cm=40 dr_m=31911 dtheta_mdeg=30000 risk_confidence=0.2824
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=935000ms] T1 [PHYSICS]   | sat r=6766967m θ=0 mdeg | debris_count=6
+[T=940000ms] T1 [PHYSICS]   | sat r=6767070m θ=0 mdeg | debris_count=6
+[T=941000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2730 size_cm=15 dr_m=2730 dtheta_mdeg=1 risk_confidence=0.9209
+  [risk-item] debris_id=2 class=WATCH proximity=2030 size_cm=8 dr_m=2030 dtheta_mdeg=50 risk_confidence=0.9037
+  [risk-item] debris_id=3 class=WATCH proximity=13055 size_cm=25 dr_m=12930 dtheta_mdeg=25000 risk_confidence=0.8074
+  [risk-item] debris_id=5 class=WATCH proximity=2741 size_cm=10 dr_m=2741 dtheta_mdeg=0 risk_confidence=0.8982
+  [risk-item] debris_id=6 class=WATCH proximity=31946 size_cm=40 dr_m=31796 dtheta_mdeg=30000 risk_confidence=0.2796
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=943000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.8461
+[T=945000ms] T1 [PHYSICS]   | sat r=6767070m θ=0 mdeg | debris_count=6
+[T=950000ms] T1 [PHYSICS]   | sat r=6767070m θ=0 mdeg | debris_count=6
+[T=951000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2732 size_cm=15 dr_m=2732 dtheta_mdeg=1 risk_confidence=0.9208
+  [risk-item] debris_id=2 class=WATCH proximity=2032 size_cm=8 dr_m=2032 dtheta_mdeg=50 risk_confidence=0.9036
+  [risk-item] debris_id=3 class=WATCH proximity=13055 size_cm=25 dr_m=12930 dtheta_mdeg=25000 risk_confidence=0.8074
+  [risk-item] debris_id=5 class=WATCH proximity=2741 size_cm=10 dr_m=2741 dtheta_mdeg=0 risk_confidence=0.8982
+  [risk-item] debris_id=6 class=WATCH proximity=31934 size_cm=40 dr_m=31784 dtheta_mdeg=30000 risk_confidence=0.2794
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=955000ms] T1 [PHYSICS]   | sat r=6767174m θ=0 mdeg | debris_count=6
+[T=960000ms] T1 [PHYSICS]   | sat r=6767174m θ=0 mdeg | debris_count=6
+[T=961000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2838 size_cm=15 dr_m=2838 dtheta_mdeg=1 risk_confidence=0.9193
+  [risk-item] debris_id=2 class=WATCH proximity=2138 size_cm=8 dr_m=2138 dtheta_mdeg=50 risk_confidence=0.9001
+  [risk-item] debris_id=3 class=WATCH proximity=12951 size_cm=25 dr_m=12826 dtheta_mdeg=25000 risk_confidence=0.8094
+  [risk-item] debris_id=5 class=WATCH proximity=2845 size_cm=10 dr_m=2845 dtheta_mdeg=0 risk_confidence=0.8953
+  [risk-item] debris_id=6 class=WATCH proximity=31818 size_cm=40 dr_m=31668 dtheta_mdeg=30000 risk_confidence=0.2766
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=963000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.8597
+
+[T=964000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000E1578 r=00674177 th=00000000 hr=0 dv=0 dr=0 cpu=77.46% [CRC:6CF3 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000E6398 r=006741DE th=00000000 hr=0 dv=0 dr=0 cpu=77.36% [CRC:3771 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000EB1B8 r=00674246 th=00000000 hr=0 dv=0 dr=0 cpu=77.27% [CRC:4E95 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=965000ms] T1 [PHYSICS]   | sat r=6767174m θ=0 mdeg | debris_count=6
+[T=970000ms] T1 [PHYSICS]   | sat r=6767277m θ=0 mdeg | debris_count=6
+[T=971000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2943 size_cm=15 dr_m=2943 dtheta_mdeg=1 risk_confidence=0.9177
+  [risk-item] debris_id=2 class=WATCH proximity=2243 size_cm=8 dr_m=2243 dtheta_mdeg=50 risk_confidence=0.8965
+  [risk-item] debris_id=3 class=WATCH proximity=12848 size_cm=25 dr_m=12723 dtheta_mdeg=25000 risk_confidence=0.8112
+  [risk-item] debris_id=5 class=WATCH proximity=2948 size_cm=10 dr_m=2948 dtheta_mdeg=0 risk_confidence=0.8924
+  [risk-item] debris_id=6 class=WATCH proximity=31703 size_cm=40 dr_m=31553 dtheta_mdeg=30000 risk_confidence=0.2739
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=975000ms] T1 [PHYSICS]   | sat r=6767277m θ=0 mdeg | debris_count=6
+[T=980000ms] T1 [PHYSICS]   | sat r=6767277m θ=0 mdeg | debris_count=6
+[T=981000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=2945 size_cm=15 dr_m=2945 dtheta_mdeg=1 risk_confidence=0.9176
+  [risk-item] debris_id=2 class=WATCH proximity=2245 size_cm=8 dr_m=2245 dtheta_mdeg=50 risk_confidence=0.8964
+  [risk-item] debris_id=3 class=WATCH proximity=12848 size_cm=25 dr_m=12723 dtheta_mdeg=25000 risk_confidence=0.8112
+  [risk-item] debris_id=5 class=WATCH proximity=2948 size_cm=10 dr_m=2948 dtheta_mdeg=0 risk_confidence=0.8924
+  [risk-item] debris_id=6 class=WATCH proximity=31691 size_cm=40 dr_m=31541 dtheta_mdeg=30000 risk_confidence=0.2737
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=983000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.8768
+[T=985000ms] T1 [PHYSICS]   | sat r=6767277m θ=1 mdeg | debris_count=6
+[T=990000ms] T1 [PHYSICS]   | sat r=6767380m θ=1 mdeg | debris_count=6
+[T=991000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3050 size_cm=15 dr_m=3050 dtheta_mdeg=0 risk_confidence=0.9161
+  [risk-item] debris_id=2 class=WATCH proximity=2350 size_cm=8 dr_m=2350 dtheta_mdeg=49 risk_confidence=0.8927
+  [risk-item] debris_id=3 class=WATCH proximity=12744 size_cm=25 dr_m=12620 dtheta_mdeg=24999 risk_confidence=0.8132
+  [risk-item] debris_id=5 class=WATCH proximity=3051 size_cm=10 dr_m=3051 dtheta_mdeg=1 risk_confidence=0.8894
+  [risk-item] debris_id=6 class=WATCH proximity=31576 size_cm=40 dr_m=31426 dtheta_mdeg=30001 risk_confidence=0.2710
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=995000ms] T1 [PHYSICS]   | sat r=6767380m θ=1 mdeg | debris_count=6
+[T=1000000ms] T1 [PHYSICS]   | sat r=6767380m θ=1 mdeg | debris_count=6
+[T=1001000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3052 size_cm=15 dr_m=3052 dtheta_mdeg=0 risk_confidence=0.9160
+  [risk-item] debris_id=2 class=WATCH proximity=2352 size_cm=8 dr_m=2352 dtheta_mdeg=49 risk_confidence=0.8926
+  [risk-item] debris_id=3 class=WATCH proximity=12744 size_cm=25 dr_m=12620 dtheta_mdeg=24999 risk_confidence=0.8132
+  [risk-item] debris_id=5 class=WATCH proximity=3051 size_cm=10 dr_m=3051 dtheta_mdeg=1 risk_confidence=0.8894
+  [risk-item] debris_id=6 class=WATCH proximity=31564 size_cm=40 dr_m=31414 dtheta_mdeg=30001 risk_confidence=0.2707
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1003000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.8905
+[T=1005000ms] T1 [PHYSICS]   | sat r=6767484m θ=1 mdeg | debris_count=6
+[T=1010000ms] T1 [PHYSICS]   | sat r=6767484m θ=1 mdeg | debris_count=6
+[T=1011000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3158 size_cm=15 dr_m=3158 dtheta_mdeg=0 risk_confidence=0.9144
+  [risk-item] debris_id=2 class=WATCH proximity=2458 size_cm=8 dr_m=2458 dtheta_mdeg=49 risk_confidence=0.8888
+  [risk-item] debris_id=3 class=WATCH proximity=12640 size_cm=25 dr_m=12516 dtheta_mdeg=24999 risk_confidence=0.8150
+  [risk-item] debris_id=5 class=WATCH proximity=3155 size_cm=10 dr_m=3155 dtheta_mdeg=1 risk_confidence=0.8863
+  [risk-item] debris_id=6 class=WATCH proximity=31448 size_cm=40 dr_m=31298 dtheta_mdeg=30001 risk_confidence=0.2681
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1015000ms] T1 [PHYSICS]   | sat r=6767484m θ=1 mdeg | debris_count=6
+[T=1020000ms] T1 [PHYSICS]   | sat r=6767587m θ=1 mdeg | debris_count=6
+[T=1021000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3263 size_cm=15 dr_m=3263 dtheta_mdeg=0 risk_confidence=0.9127
+  [risk-item] debris_id=2 class=WATCH proximity=2563 size_cm=8 dr_m=2563 dtheta_mdeg=49 risk_confidence=0.8848
+  [risk-item] debris_id=3 class=WATCH proximity=12537 size_cm=25 dr_m=12413 dtheta_mdeg=24999 risk_confidence=0.8169
+  [risk-item] debris_id=5 class=WATCH proximity=3258 size_cm=10 dr_m=3258 dtheta_mdeg=1 risk_confidence=0.8831
+  [risk-item] debris_id=6 class=WATCH proximity=31333 size_cm=40 dr_m=31183 dtheta_mdeg=30001 risk_confidence=0.2654
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1023000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.9041
+
+[T=1024000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000EFFD8 r=006742AD th=00000000 hr=0 dv=0 dr=0 cpu=77.21% [CRC:E4FE G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=000F4DF8 r=00674314 th=00000001 hr=0 dv=0 dr=0 cpu=77.12% [CRC:CB30 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=000F9C18 r=006743E3 th=00000001 hr=0 dv=0 dr=0 cpu=77.03% [CRC:0464 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1025000ms] T1 [PHYSICS]   | sat r=6767587m θ=1 mdeg | debris_count=6
+[T=1030000ms] T1 [PHYSICS]   | sat r=6767587m θ=1 mdeg | debris_count=6
+[T=1031000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3265 size_cm=15 dr_m=3265 dtheta_mdeg=0 risk_confidence=0.9127
+  [risk-item] debris_id=2 class=WATCH proximity=2565 size_cm=8 dr_m=2565 dtheta_mdeg=49 risk_confidence=0.8847
+  [risk-item] debris_id=3 class=WATCH proximity=12537 size_cm=25 dr_m=12413 dtheta_mdeg=24999 risk_confidence=0.8169
+  [risk-item] debris_id=5 class=WATCH proximity=3258 size_cm=10 dr_m=3258 dtheta_mdeg=1 risk_confidence=0.8831
+  [risk-item] debris_id=6 class=WATCH proximity=31321 size_cm=40 dr_m=31171 dtheta_mdeg=30001 risk_confidence=0.2651
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1035000ms] T1 [PHYSICS]   | sat r=6767690m θ=1 mdeg | debris_count=6
+[T=1040000ms] T1 [PHYSICS]   | sat r=6767690m θ=1 mdeg | debris_count=6
+[T=1041000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3370 size_cm=15 dr_m=3370 dtheta_mdeg=0 risk_confidence=0.9110
+  [risk-item] debris_id=2 class=WATCH proximity=2670 size_cm=8 dr_m=2670 dtheta_mdeg=49 risk_confidence=0.8806
+  [risk-item] debris_id=3 class=WATCH proximity=12434 size_cm=25 dr_m=12310 dtheta_mdeg=24999 risk_confidence=0.8187
+  [risk-item] debris_id=5 class=WATCH proximity=3361 size_cm=10 dr_m=3361 dtheta_mdeg=1 risk_confidence=0.8799
+  [risk-item] debris_id=6 class=WATCH proximity=31206 size_cm=40 dr_m=31056 dtheta_mdeg=30001 risk_confidence=0.2625
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1043000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.9212
+[T=1045000ms] T1 [PHYSICS]   | sat r=6767690m θ=1 mdeg | debris_count=6
+[T=1050000ms] T1 [PHYSICS]   | sat r=6767794m θ=1 mdeg | debris_count=6
+[T=1051000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3476 size_cm=15 dr_m=3476 dtheta_mdeg=0 risk_confidence=0.9093
+  [risk-item] debris_id=2 class=WATCH proximity=2776 size_cm=8 dr_m=2776 dtheta_mdeg=49 risk_confidence=0.8764
+  [risk-item] debris_id=3 class=WATCH proximity=12330 size_cm=25 dr_m=12206 dtheta_mdeg=24999 risk_confidence=0.8206
+  [risk-item] debris_id=5 class=WATCH proximity=3465 size_cm=10 dr_m=3465 dtheta_mdeg=1 risk_confidence=0.8766
+  [risk-item] debris_id=6 class=WATCH proximity=31090 size_cm=40 dr_m=30940 dtheta_mdeg=30001 risk_confidence=0.2598
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1055000ms] T1 [PHYSICS]   | sat r=6767794m θ=1 mdeg | debris_count=6
+[T=1060000ms] T1 [PHYSICS]   | sat r=6767794m θ=1 mdeg | debris_count=6
+[T=1061000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3478 size_cm=15 dr_m=3478 dtheta_mdeg=0 risk_confidence=0.9092
+  [risk-item] debris_id=2 class=WATCH proximity=2778 size_cm=8 dr_m=2778 dtheta_mdeg=49 risk_confidence=0.8763
+  [risk-item] debris_id=3 class=WATCH proximity=12330 size_cm=25 dr_m=12206 dtheta_mdeg=24999 risk_confidence=0.8206
+  [risk-item] debris_id=5 class=WATCH proximity=3465 size_cm=10 dr_m=3465 dtheta_mdeg=1 risk_confidence=0.8766
+  [risk-item] debris_id=6 class=WATCH proximity=31078 size_cm=40 dr_m=30928 dtheta_mdeg=30001 risk_confidence=0.2596
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1063000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.9349
+[T=1065000ms] T1 [PHYSICS]   | sat r=6767897m θ=1 mdeg | debris_count=6
+[T=1070000ms] T1 [PHYSICS]   | sat r=6767897m θ=1 mdeg | debris_count=6
+[T=1071000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3583 size_cm=15 dr_m=3583 dtheta_mdeg=0 risk_confidence=0.9075
+  [risk-item] debris_id=2 class=WATCH proximity=2883 size_cm=8 dr_m=2883 dtheta_mdeg=49 risk_confidence=0.8720
+  [risk-item] debris_id=3 class=WATCH proximity=12227 size_cm=25 dr_m=12103 dtheta_mdeg=24999 risk_confidence=0.8224
+  [risk-item] debris_id=5 class=WATCH proximity=3568 size_cm=10 dr_m=3568 dtheta_mdeg=1 risk_confidence=0.8732
+  [risk-item] debris_id=6 class=WATCH proximity=30963 size_cm=40 dr_m=30813 dtheta_mdeg=30001 risk_confidence=0.2570
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1075000ms] T1 [PHYSICS]   | sat r=6767897m θ=1 mdeg | debris_count=6
+[T=1080000ms] T1 [PHYSICS]   | sat r=6767897m θ=1 mdeg | debris_count=6
+[T=1081000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3585 size_cm=15 dr_m=3585 dtheta_mdeg=0 risk_confidence=0.9075
+  [risk-item] debris_id=2 class=WATCH proximity=2885 size_cm=8 dr_m=2885 dtheta_mdeg=49 risk_confidence=0.8719
+  [risk-item] debris_id=3 class=WATCH proximity=12227 size_cm=25 dr_m=12103 dtheta_mdeg=24999 risk_confidence=0.8224
+  [risk-item] debris_id=5 class=WATCH proximity=3568 size_cm=10 dr_m=3568 dtheta_mdeg=1 risk_confidence=0.8732
+  [risk-item] debris_id=6 class=WATCH proximity=30951 size_cm=40 dr_m=30801 dtheta_mdeg=30001 risk_confidence=0.2567
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1083000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.9485
+
+[T=1084000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000FEA38 r=0067444A th=00000001 hr=0 dv=0 dr=0 cpu=76.98% [CRC:6D37 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00103858 r=006744B2 th=00000001 hr=0 dv=0 dr=0 cpu=76.90% [CRC:414D G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00108678 r=00674519 th=00000001 hr=0 dv=0 dr=0 cpu=76.82% [CRC:577B G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1085000ms] T1 [PHYSICS]   | sat r=6768000m θ=1 mdeg | debris_count=6
+[T=1090000ms] T1 [PHYSICS]   | sat r=6768000m θ=1 mdeg | debris_count=6
+[T=1091000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3690 size_cm=15 dr_m=3690 dtheta_mdeg=0 risk_confidence=0.9057
+  [risk-item] debris_id=2 class=WATCH proximity=2990 size_cm=8 dr_m=2990 dtheta_mdeg=49 risk_confidence=0.8675
+  [risk-item] debris_id=3 class=WATCH proximity=12124 size_cm=25 dr_m=12000 dtheta_mdeg=24999 risk_confidence=0.8242
+  [risk-item] debris_id=5 class=WATCH proximity=3671 size_cm=10 dr_m=3671 dtheta_mdeg=1 risk_confidence=0.8698
+  [risk-item] debris_id=6 class=WATCH proximity=30836 size_cm=40 dr_m=30686 dtheta_mdeg=30001 risk_confidence=0.2542
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1095000ms] T1 [PHYSICS]   | sat r=6768000m θ=1 mdeg | debris_count=6
+[T=1100000ms] T1 [PHYSICS]   | sat r=6768104m θ=1 mdeg | debris_count=6
+[T=1101000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3796 size_cm=15 dr_m=3796 dtheta_mdeg=0 risk_confidence=0.9038
+  [risk-item] debris_id=2 class=WATCH proximity=3096 size_cm=8 dr_m=3096 dtheta_mdeg=49 risk_confidence=0.8628
+  [risk-item] debris_id=3 class=WATCH proximity=12020 size_cm=25 dr_m=11896 dtheta_mdeg=24999 risk_confidence=0.8260
+  [risk-item] debris_id=5 class=WATCH proximity=3775 size_cm=10 dr_m=3775 dtheta_mdeg=1 risk_confidence=0.8662
+  [risk-item] debris_id=6 class=WATCH proximity=30720 size_cm=40 dr_m=30570 dtheta_mdeg=30001 risk_confidence=0.2516
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1103000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.9656
+[T=1105000ms] T1 [PHYSICS]   | sat r=6768104m θ=1 mdeg | debris_count=6
+[T=1110000ms] T1 [PHYSICS]   | sat r=6768104m θ=1 mdeg | debris_count=6
+[T=1111000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3798 size_cm=15 dr_m=3798 dtheta_mdeg=0 risk_confidence=0.9038
+  [risk-item] debris_id=2 class=WATCH proximity=3098 size_cm=8 dr_m=3098 dtheta_mdeg=49 risk_confidence=0.8627
+  [risk-item] debris_id=3 class=WATCH proximity=12020 size_cm=25 dr_m=11896 dtheta_mdeg=24999 risk_confidence=0.8260
+  [risk-item] debris_id=5 class=WATCH proximity=3775 size_cm=10 dr_m=3775 dtheta_mdeg=1 risk_confidence=0.8662
+  [risk-item] debris_id=6 class=WATCH proximity=30708 size_cm=40 dr_m=30558 dtheta_mdeg=30001 risk_confidence=0.2513
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1115000ms] T1 [PHYSICS]   | sat r=6768207m θ=1 mdeg | debris_count=6
+[T=1120000ms] T1 [PHYSICS]   | sat r=6768207m θ=1 mdeg | debris_count=6
+[T=1121000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=3903 size_cm=15 dr_m=3903 dtheta_mdeg=0 risk_confidence=0.9020
+  [risk-item] debris_id=2 class=WATCH proximity=3203 size_cm=8 dr_m=3203 dtheta_mdeg=49 risk_confidence=0.8580
+  [risk-item] debris_id=3 class=WATCH proximity=11917 size_cm=25 dr_m=11793 dtheta_mdeg=24999 risk_confidence=0.8278
+  [risk-item] debris_id=5 class=WATCH proximity=3878 size_cm=10 dr_m=3878 dtheta_mdeg=1 risk_confidence=0.8625
+  [risk-item] debris_id=6 class=WATCH proximity=30593 size_cm=40 dr_m=30443 dtheta_mdeg=30001 risk_confidence=0.2488
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1123000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=0.9793
+[T=1125000ms] T1 [PHYSICS]   | sat r=6768207m θ=1 mdeg | debris_count=6
+[T=1130000ms] T1 [PHYSICS]   | sat r=6768310m θ=1 mdeg | debris_count=6
+[T=1131000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4008 size_cm=15 dr_m=4008 dtheta_mdeg=0 risk_confidence=0.9001
+  [risk-item] debris_id=2 class=WATCH proximity=3308 size_cm=8 dr_m=3308 dtheta_mdeg=49 risk_confidence=0.8531
+  [risk-item] debris_id=3 class=WATCH proximity=11814 size_cm=25 dr_m=11690 dtheta_mdeg=24999 risk_confidence=0.8295
+  [risk-item] debris_id=5 class=WATCH proximity=3981 size_cm=10 dr_m=3981 dtheta_mdeg=1 risk_confidence=0.8588
+  [risk-item] debris_id=6 class=WATCH proximity=30478 size_cm=40 dr_m=30328 dtheta_mdeg=30001 risk_confidence=0.2462
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1135000ms] T1 [PHYSICS]   | sat r=6768310m θ=1 mdeg | debris_count=6
+[T=1140000ms] T1 [PHYSICS]   | sat r=6768310m θ=1 mdeg | debris_count=6
+[T=1141000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4010 size_cm=15 dr_m=4010 dtheta_mdeg=0 risk_confidence=0.9001
+  [risk-item] debris_id=2 class=WATCH proximity=3310 size_cm=8 dr_m=3310 dtheta_mdeg=49 risk_confidence=0.8530
+  [risk-item] debris_id=3 class=WATCH proximity=11814 size_cm=25 dr_m=11690 dtheta_mdeg=24999 risk_confidence=0.8295
+  [risk-item] debris_id=5 class=WATCH proximity=3981 size_cm=10 dr_m=3981 dtheta_mdeg=1 risk_confidence=0.8588
+  [risk-item] debris_id=6 class=WATCH proximity=30466 size_cm=40 dr_m=30316 dtheta_mdeg=30001 risk_confidence=0.2460
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1143000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=0.9929
+
+[T=1144000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0010D498 r=006745E8 th=00000001 hr=0 dv=0 dr=0 cpu=76.78% [CRC:31F6 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=001122B8 r=0067464F th=00000001 hr=0 dv=0 dr=0 cpu=76.71% [CRC:7D7E G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=001170D8 r=006746B6 th=00000001 hr=0 dv=0 dr=0 cpu=76.63% [CRC:7D73 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1145000ms] T1 [PHYSICS]   | sat r=6768413m θ=1 mdeg | debris_count=6
+[T=1150000ms] T1 [PHYSICS]   | sat r=6768413m θ=1 mdeg | debris_count=6
+[T=1151000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4115 size_cm=15 dr_m=4115 dtheta_mdeg=0 risk_confidence=0.8982
+  [risk-item] debris_id=2 class=WATCH proximity=3415 size_cm=8 dr_m=3415 dtheta_mdeg=49 risk_confidence=0.8481
+  [risk-item] debris_id=3 class=WATCH proximity=11711 size_cm=25 dr_m=11587 dtheta_mdeg=24999 risk_confidence=0.8313
+  [risk-item] debris_id=5 class=WATCH proximity=4084 size_cm=10 dr_m=4084 dtheta_mdeg=1 risk_confidence=0.8551
+  [risk-item] debris_id=6 class=WATCH proximity=30351 size_cm=40 dr_m=30201 dtheta_mdeg=30001 risk_confidence=0.2435
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1155000ms] T1 [PHYSICS]   | sat r=6768413m θ=1 mdeg | debris_count=6
+[T=1160000ms] T1 [PHYSICS]   | sat r=6768517m θ=1 mdeg | debris_count=6
+[T=1161000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4221 size_cm=15 dr_m=4221 dtheta_mdeg=0 risk_confidence=0.8962
+  [risk-item] debris_id=2 class=WATCH proximity=3521 size_cm=8 dr_m=3521 dtheta_mdeg=49 risk_confidence=0.8428
+  [risk-item] debris_id=3 class=WATCH proximity=11607 size_cm=25 dr_m=11483 dtheta_mdeg=24999 risk_confidence=0.8330
+  [risk-item] debris_id=5 class=WATCH proximity=4188 size_cm=10 dr_m=4188 dtheta_mdeg=1 risk_confidence=0.8512
+  [risk-item] debris_id=6 class=WATCH proximity=30235 size_cm=40 dr_m=30085 dtheta_mdeg=30001 risk_confidence=0.2410
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1163000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.0100
+[T=1165000ms] T1 [PHYSICS]   | sat r=6768517m θ=1 mdeg | debris_count=6
+[T=1170000ms] T1 [PHYSICS]   | sat r=6768517m θ=1 mdeg | debris_count=6
+[T=1171000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4223 size_cm=15 dr_m=4223 dtheta_mdeg=0 risk_confidence=0.8962
+  [risk-item] debris_id=2 class=WATCH proximity=3523 size_cm=8 dr_m=3523 dtheta_mdeg=49 risk_confidence=0.8427
+  [risk-item] debris_id=3 class=WATCH proximity=11607 size_cm=25 dr_m=11483 dtheta_mdeg=24999 risk_confidence=0.8330
+  [risk-item] debris_id=5 class=WATCH proximity=4188 size_cm=10 dr_m=4188 dtheta_mdeg=1 risk_confidence=0.8512
+  [risk-item] debris_id=6 class=WATCH proximity=30223 size_cm=40 dr_m=30073 dtheta_mdeg=30001 risk_confidence=0.2408
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1175000ms] T1 [PHYSICS]   | sat r=6768620m θ=1 mdeg | debris_count=6
+[T=1180000ms] T1 [PHYSICS]   | sat r=6768620m θ=1 mdeg | debris_count=6
+[T=1181000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4328 size_cm=15 dr_m=4328 dtheta_mdeg=0 risk_confidence=0.8942
+  [risk-item] debris_id=2 class=WATCH proximity=3628 size_cm=8 dr_m=3628 dtheta_mdeg=49 risk_confidence=0.8375
+  [risk-item] debris_id=3 class=WATCH proximity=11504 size_cm=25 dr_m=11380 dtheta_mdeg=24999 risk_confidence=0.8347
+  [risk-item] debris_id=5 class=WATCH proximity=4291 size_cm=10 dr_m=4291 dtheta_mdeg=1 risk_confidence=0.8472
+  [risk-item] debris_id=6 class=WATCH proximity=30108 size_cm=40 dr_m=29958 dtheta_mdeg=30001 risk_confidence=0.2383
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1183000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.0237
+[T=1185000ms] T1 [PHYSICS]   | sat r=6768620m θ=1 mdeg | debris_count=6
+[T=1190000ms] T1 [PHYSICS]   | sat r=6768723m θ=1 mdeg | debris_count=6
+[T=1191000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4433 size_cm=15 dr_m=4433 dtheta_mdeg=0 risk_confidence=0.8922
+  [risk-item] debris_id=2 class=WATCH proximity=3733 size_cm=8 dr_m=3733 dtheta_mdeg=49 risk_confidence=0.8320
+  [risk-item] debris_id=3 class=WATCH proximity=11401 size_cm=25 dr_m=11277 dtheta_mdeg=24999 risk_confidence=0.8364
+  [risk-item] debris_id=5 class=WATCH proximity=4394 size_cm=10 dr_m=4394 dtheta_mdeg=1 risk_confidence=0.8431
+  [risk-item] debris_id=6 class=WATCH proximity=29993 size_cm=40 dr_m=29843 dtheta_mdeg=30001 risk_confidence=0.2358
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1195000ms] T1 [PHYSICS]   | sat r=6768723m θ=1 mdeg | debris_count=6
+[T=1200000ms] T1 [PHYSICS]   | sat r=6768723m θ=1 mdeg | debris_count=6
+[T=1201000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4435 size_cm=15 dr_m=4435 dtheta_mdeg=0 risk_confidence=0.8922
+  [risk-item] debris_id=2 class=WATCH proximity=3735 size_cm=8 dr_m=3735 dtheta_mdeg=49 risk_confidence=0.8319
+  [risk-item] debris_id=3 class=WATCH proximity=11401 size_cm=25 dr_m=11277 dtheta_mdeg=24999 risk_confidence=0.8364
+  [risk-item] debris_id=5 class=WATCH proximity=4394 size_cm=10 dr_m=4394 dtheta_mdeg=1 risk_confidence=0.8431
+  [risk-item] debris_id=6 class=WATCH proximity=29981 size_cm=40 dr_m=29831 dtheta_mdeg=30001 risk_confidence=0.2356
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1203000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.0373
+
+[T=1204000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0011BEF8 r=00674785 th=00000001 hr=0 dv=0 dr=0 cpu=76.60% [CRC:A435 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00120D18 r=006747EC th=00000001 hr=0 dv=0 dr=0 cpu=76.53% [CRC:33D8 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00125B38 r=00674853 th=00000001 hr=0 dv=0 dr=0 cpu=76.46% [CRC:68A5 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1205000ms] T1 [PHYSICS]   | sat r=6768827m θ=1 mdeg | debris_count=6
+[T=1210000ms] T1 [PHYSICS]   | sat r=6768827m θ=1 mdeg | debris_count=6
+[T=1211000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4541 size_cm=15 dr_m=4541 dtheta_mdeg=0 risk_confidence=0.8901
+  [risk-item] debris_id=2 class=WATCH proximity=3841 size_cm=8 dr_m=3841 dtheta_mdeg=49 risk_confidence=0.8263
+  [risk-item] debris_id=3 class=WATCH proximity=11297 size_cm=25 dr_m=11173 dtheta_mdeg=24999 risk_confidence=0.8381
+  [risk-item] debris_id=5 class=WATCH proximity=4498 size_cm=10 dr_m=4498 dtheta_mdeg=1 risk_confidence=0.8390
+  [risk-item] debris_id=6 class=WATCH proximity=29865 size_cm=40 dr_m=29715 dtheta_mdeg=30001 risk_confidence=0.2331
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1215000ms] T1 [PHYSICS]   | sat r=6768827m θ=1 mdeg | debris_count=6
+[T=1220000ms] T1 [PHYSICS]   | sat r=6768930m θ=1 mdeg | debris_count=6
+[T=1221000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4646 size_cm=15 dr_m=4646 dtheta_mdeg=0 risk_confidence=0.8880
+  [risk-item] debris_id=2 class=WATCH proximity=3946 size_cm=8 dr_m=3946 dtheta_mdeg=49 risk_confidence=0.8206
+  [risk-item] debris_id=3 class=WATCH proximity=11194 size_cm=25 dr_m=11070 dtheta_mdeg=24999 risk_confidence=0.8398
+  [risk-item] debris_id=5 class=WATCH proximity=4601 size_cm=10 dr_m=4601 dtheta_mdeg=1 risk_confidence=0.8347
+  [risk-item] debris_id=6 class=WATCH proximity=29750 size_cm=40 dr_m=29600 dtheta_mdeg=30001 risk_confidence=0.2307
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1223000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.0544
+[T=1225000ms] T1 [PHYSICS]   | sat r=6768930m θ=1 mdeg | debris_count=6
+[T=1230000ms] T1 [PHYSICS]   | sat r=6768930m θ=1 mdeg | debris_count=6
+[T=1231000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4648 size_cm=15 dr_m=4648 dtheta_mdeg=0 risk_confidence=0.8880
+  [risk-item] debris_id=2 class=WATCH proximity=3948 size_cm=8 dr_m=3948 dtheta_mdeg=49 risk_confidence=0.8204
+  [risk-item] debris_id=3 class=WATCH proximity=11194 size_cm=25 dr_m=11070 dtheta_mdeg=24999 risk_confidence=0.8398
+  [risk-item] debris_id=5 class=WATCH proximity=4601 size_cm=10 dr_m=4601 dtheta_mdeg=1 risk_confidence=0.8347
+  [risk-item] debris_id=6 class=WATCH proximity=29738 size_cm=40 dr_m=29588 dtheta_mdeg=30001 risk_confidence=0.2305
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1235000ms] T1 [PHYSICS]   | sat r=6769033m θ=1 mdeg | debris_count=6
+[T=1240000ms] T1 [PHYSICS]   | sat r=6769033m θ=1 mdeg | debris_count=6
+[T=1241000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4753 size_cm=15 dr_m=4753 dtheta_mdeg=0 risk_confidence=0.8859
+  [risk-item] debris_id=2 class=WATCH proximity=4053 size_cm=8 dr_m=4053 dtheta_mdeg=49 risk_confidence=0.8146
+  [risk-item] debris_id=3 class=WATCH proximity=11091 size_cm=25 dr_m=10967 dtheta_mdeg=24999 risk_confidence=0.8414
+  [risk-item] debris_id=5 class=WATCH proximity=4704 size_cm=10 dr_m=4704 dtheta_mdeg=1 risk_confidence=0.8304
+  [risk-item] debris_id=6 class=WATCH proximity=29623 size_cm=40 dr_m=29473 dtheta_mdeg=30001 risk_confidence=0.2281
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1243000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.0681
+[T=1245000ms] T1 [PHYSICS]   | sat r=6769033m θ=1 mdeg | debris_count=6
+[T=1250000ms] T1 [PHYSICS]   | sat r=6769137m θ=1 mdeg | debris_count=6
+[T=1251000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4859 size_cm=15 dr_m=4859 dtheta_mdeg=0 risk_confidence=0.8837
+  [risk-item] debris_id=2 class=WATCH proximity=4159 size_cm=8 dr_m=4159 dtheta_mdeg=49 risk_confidence=0.8085
+  [risk-item] debris_id=3 class=WATCH proximity=10987 size_cm=25 dr_m=10863 dtheta_mdeg=24999 risk_confidence=0.8431
+  [risk-item] debris_id=5 class=WATCH proximity=4808 size_cm=10 dr_m=4808 dtheta_mdeg=1 risk_confidence=0.8260
+  [risk-item] debris_id=6 class=WATCH proximity=29507 size_cm=40 dr_m=29357 dtheta_mdeg=30001 risk_confidence=0.2257
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1255000ms] T1 [PHYSICS]   | sat r=6769137m θ=1 mdeg | debris_count=6
+[T=1260000ms] T1 [PHYSICS]   | sat r=6769240m θ=1 mdeg | debris_count=6
+[T=1261000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4964 size_cm=15 dr_m=4964 dtheta_mdeg=0 risk_confidence=0.8815
+  [risk-item] debris_id=2 class=WATCH proximity=4264 size_cm=8 dr_m=4264 dtheta_mdeg=49 risk_confidence=0.8023
+  [risk-item] debris_id=3 class=WATCH proximity=10884 size_cm=25 dr_m=10760 dtheta_mdeg=24999 risk_confidence=0.8447
+  [risk-item] debris_id=5 class=WATCH proximity=4911 size_cm=10 dr_m=4911 dtheta_mdeg=1 risk_confidence=0.8215
+  [risk-item] debris_id=6 class=WATCH proximity=29392 size_cm=40 dr_m=29242 dtheta_mdeg=30001 risk_confidence=0.2234
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1263000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.0817
+
+[T=1264000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0012A958 r=00674922 th=00000001 hr=0 dv=0 dr=0 cpu=76.43% [CRC:1AB7 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0012F778 r=00674989 th=00000001 hr=0 dv=0 dr=0 cpu=76.37% [CRC:EF32 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00134598 r=00674A58 th=00000001 hr=0 dv=0 dr=0 cpu=76.31% [CRC:E150 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1265000ms] T1 [PHYSICS]   | sat r=6769240m θ=1 mdeg | debris_count=6
+[T=1270000ms] T1 [PHYSICS]   | sat r=6769240m θ=1 mdeg | debris_count=6
+[T=1271000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=4966 size_cm=15 dr_m=4966 dtheta_mdeg=0 risk_confidence=0.8815
+  [risk-item] debris_id=2 class=WATCH proximity=4266 size_cm=8 dr_m=4266 dtheta_mdeg=49 risk_confidence=0.8022
+  [risk-item] debris_id=3 class=WATCH proximity=10884 size_cm=25 dr_m=10760 dtheta_mdeg=24999 risk_confidence=0.8447
+  [risk-item] debris_id=5 class=WATCH proximity=4911 size_cm=10 dr_m=4911 dtheta_mdeg=1 risk_confidence=0.8215
+  [risk-item] debris_id=6 class=WATCH proximity=29380 size_cm=40 dr_m=29230 dtheta_mdeg=30001 risk_confidence=0.2231
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1275000ms] T1 [PHYSICS]   | sat r=6769343m θ=1 mdeg | debris_count=6
+[T=1280000ms] T1 [PHYSICS]   | sat r=6769343m θ=1 mdeg | debris_count=6
+[T=1281000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5071 size_cm=15 dr_m=5071 dtheta_mdeg=0 risk_confidence=0.8793
+  [risk-item] debris_id=2 class=WATCH proximity=4371 size_cm=8 dr_m=4371 dtheta_mdeg=49 risk_confidence=0.7959
+  [risk-item] debris_id=3 class=WATCH proximity=10781 size_cm=25 dr_m=10657 dtheta_mdeg=24999 risk_confidence=0.8464
+  [risk-item] debris_id=5 class=WATCH proximity=5014 size_cm=10 dr_m=5014 dtheta_mdeg=1 risk_confidence=0.8169
+  [risk-item] debris_id=6 class=WATCH proximity=29265 size_cm=40 dr_m=29115 dtheta_mdeg=30001 risk_confidence=0.2208
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1283000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.0988
+[T=1285000ms] T1 [PHYSICS]   | sat r=6769343m θ=1 mdeg | debris_count=6
+[T=1290000ms] T1 [PHYSICS]   | sat r=6769447m θ=1 mdeg | debris_count=6
+[T=1291000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5177 size_cm=15 dr_m=5177 dtheta_mdeg=0 risk_confidence=0.8770
+  [risk-item] debris_id=2 class=WATCH proximity=4477 size_cm=8 dr_m=4477 dtheta_mdeg=49 risk_confidence=0.7894
+  [risk-item] debris_id=3 class=WATCH proximity=10677 size_cm=25 dr_m=10553 dtheta_mdeg=24999 risk_confidence=0.8480
+  [risk-item] debris_id=5 class=WATCH proximity=5118 size_cm=10 dr_m=5118 dtheta_mdeg=1 risk_confidence=0.8122
+  [risk-item] debris_id=6 class=WATCH proximity=29149 size_cm=40 dr_m=28999 dtheta_mdeg=30001 risk_confidence=0.2184
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1295000ms] T1 [PHYSICS]   | sat r=6769447m θ=1 mdeg | debris_count=6
+[T=1300000ms] T1 [PHYSICS]   | sat r=6769447m θ=1 mdeg | debris_count=6
+[T=1301000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5179 size_cm=15 dr_m=5179 dtheta_mdeg=0 risk_confidence=0.8770
+  [risk-item] debris_id=2 class=WATCH proximity=4479 size_cm=8 dr_m=4479 dtheta_mdeg=49 risk_confidence=0.7892
+  [risk-item] debris_id=3 class=WATCH proximity=10677 size_cm=25 dr_m=10553 dtheta_mdeg=24999 risk_confidence=0.8480
+  [risk-item] debris_id=5 class=WATCH proximity=5118 size_cm=10 dr_m=5118 dtheta_mdeg=1 risk_confidence=0.8122
+  [risk-item] debris_id=6 class=WATCH proximity=29137 size_cm=40 dr_m=28987 dtheta_mdeg=30001 risk_confidence=0.2182
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1303000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.1125
+[T=1305000ms] T1 [PHYSICS]   | sat r=6769550m θ=1 mdeg | debris_count=6
+[T=1310000ms] T1 [PHYSICS]   | sat r=6769550m θ=1 mdeg | debris_count=6
+[T=1311000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5284 size_cm=15 dr_m=5284 dtheta_mdeg=0 risk_confidence=0.8747
+  [risk-item] debris_id=2 class=WATCH proximity=4584 size_cm=8 dr_m=4584 dtheta_mdeg=49 risk_confidence=0.7826
+  [risk-item] debris_id=3 class=WATCH proximity=10574 size_cm=25 dr_m=10450 dtheta_mdeg=24999 risk_confidence=0.8495
+  [risk-item] debris_id=5 class=WATCH proximity=5221 size_cm=10 dr_m=5221 dtheta_mdeg=1 risk_confidence=0.8075
+  [risk-item] debris_id=6 class=WATCH proximity=29022 size_cm=40 dr_m=28872 dtheta_mdeg=30001 risk_confidence=0.2159
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1315000ms] T1 [PHYSICS]   | sat r=6769550m θ=1 mdeg | debris_count=6
+[T=1320000ms] T1 [PHYSICS]   | sat r=6769653m θ=1 mdeg | debris_count=6
+[T=1321000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5389 size_cm=15 dr_m=5389 dtheta_mdeg=0 risk_confidence=0.8724
+  [risk-item] debris_id=2 class=WATCH proximity=4689 size_cm=8 dr_m=4689 dtheta_mdeg=49 risk_confidence=0.7758
+  [risk-item] debris_id=3 class=WATCH proximity=10471 size_cm=25 dr_m=10347 dtheta_mdeg=24999 risk_confidence=0.8511
+  [risk-item] debris_id=5 class=WATCH proximity=5324 size_cm=10 dr_m=5324 dtheta_mdeg=1 risk_confidence=0.8026
+  [risk-item] debris_id=6 class=WATCH proximity=28907 size_cm=40 dr_m=28757 dtheta_mdeg=30001 risk_confidence=0.2136
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1323000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.1261
+
+[T=1324000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=001393B8 r=00674ABF th=00000001 hr=0 dv=0 dr=0 cpu=76.28% [CRC:4D45 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0013E1D8 r=00674B27 th=00000001 hr=0 dv=0 dr=0 cpu=76.22% [CRC:D3F7 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00142FF8 r=00674BF5 th=00000001 hr=0 dv=0 dr=0 cpu=76.17% [CRC:4FE3 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1325000ms] T1 [PHYSICS]   | sat r=6769653m θ=1 mdeg | debris_count=6
+[T=1330000ms] T1 [PHYSICS]   | sat r=6769653m θ=1 mdeg | debris_count=6
+[T=1331000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5391 size_cm=15 dr_m=5391 dtheta_mdeg=0 risk_confidence=0.8723
+  [risk-item] debris_id=2 class=WATCH proximity=4691 size_cm=8 dr_m=4691 dtheta_mdeg=49 risk_confidence=0.7757
+  [risk-item] debris_id=3 class=WATCH proximity=10471 size_cm=25 dr_m=10347 dtheta_mdeg=24999 risk_confidence=0.8511
+  [risk-item] debris_id=5 class=WATCH proximity=5324 size_cm=10 dr_m=5324 dtheta_mdeg=1 risk_confidence=0.8026
+  [risk-item] debris_id=6 class=WATCH proximity=28895 size_cm=40 dr_m=28745 dtheta_mdeg=30001 risk_confidence=0.2134
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1335000ms] T1 [PHYSICS]   | sat r=6769756m θ=1 mdeg | debris_count=6
+[T=1340000ms] T1 [PHYSICS]   | sat r=6769756m θ=1 mdeg | debris_count=6
+[T=1341000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5496 size_cm=15 dr_m=5496 dtheta_mdeg=0 risk_confidence=0.8700
+  [risk-item] debris_id=2 class=WATCH proximity=4796 size_cm=8 dr_m=4796 dtheta_mdeg=49 risk_confidence=0.7688
+  [risk-item] debris_id=3 class=WATCH proximity=10368 size_cm=25 dr_m=10244 dtheta_mdeg=24999 risk_confidence=0.8527
+  [risk-item] debris_id=5 class=WATCH proximity=5427 size_cm=10 dr_m=5427 dtheta_mdeg=1 risk_confidence=0.7977
+  [risk-item] debris_id=6 class=WATCH proximity=28780 size_cm=40 dr_m=28630 dtheta_mdeg=30001 risk_confidence=0.2111
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1343000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.1432
+[T=1345000ms] T1 [PHYSICS]   | sat r=6769756m θ=1 mdeg | debris_count=6
+[T=1350000ms] T1 [PHYSICS]   | sat r=6769860m θ=1 mdeg | debris_count=6
+[T=1351000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5602 size_cm=15 dr_m=5602 dtheta_mdeg=0 risk_confidence=0.8676
+  [risk-item] debris_id=2 class=WATCH proximity=4902 size_cm=8 dr_m=4902 dtheta_mdeg=49 risk_confidence=0.7616
+  [risk-item] debris_id=3 class=WATCH proximity=10264 size_cm=25 dr_m=10140 dtheta_mdeg=24999 risk_confidence=0.8543
+  [risk-item] debris_id=5 class=WATCH proximity=5531 size_cm=10 dr_m=5531 dtheta_mdeg=1 risk_confidence=0.7926
+  [risk-item] debris_id=6 class=WATCH proximity=28664 size_cm=40 dr_m=28514 dtheta_mdeg=30001 risk_confidence=0.2089
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1355000ms] T1 [PHYSICS]   | sat r=6769860m θ=1 mdeg | debris_count=6
+[T=1360000ms] T1 [PHYSICS]   | sat r=6769963m θ=1 mdeg | debris_count=6
+[T=1361000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5707 size_cm=15 dr_m=5707 dtheta_mdeg=0 risk_confidence=0.8651
+  [risk-item] debris_id=2 class=WATCH proximity=5007 size_cm=8 dr_m=5007 dtheta_mdeg=49 risk_confidence=0.7544
+  [risk-item] debris_id=3 class=WATCH proximity=10161 size_cm=25 dr_m=10037 dtheta_mdeg=24999 risk_confidence=0.8558
+  [risk-item] debris_id=5 class=WATCH proximity=5634 size_cm=10 dr_m=5634 dtheta_mdeg=1 risk_confidence=0.7875
+  [risk-item] debris_id=6 class=WATCH proximity=28549 size_cm=40 dr_m=28399 dtheta_mdeg=30001 risk_confidence=0.2066
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1363000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.1569
+[T=1365000ms] T1 [PHYSICS]   | sat r=6769963m θ=1 mdeg | debris_count=6
+[T=1370000ms] T1 [PHYSICS]   | sat r=6769963m θ=1 mdeg | debris_count=6
+[T=1371000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5709 size_cm=15 dr_m=5709 dtheta_mdeg=0 risk_confidence=0.8651
+  [risk-item] debris_id=2 class=WATCH proximity=5009 size_cm=8 dr_m=5009 dtheta_mdeg=49 risk_confidence=0.7543
+  [risk-item] debris_id=3 class=WATCH proximity=10161 size_cm=25 dr_m=10037 dtheta_mdeg=24999 risk_confidence=0.8558
+  [risk-item] debris_id=5 class=WATCH proximity=5634 size_cm=10 dr_m=5634 dtheta_mdeg=1 risk_confidence=0.7875
+  [risk-item] debris_id=6 class=WATCH proximity=28537 size_cm=40 dr_m=28387 dtheta_mdeg=30001 risk_confidence=0.2064
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1375000ms] T1 [PHYSICS]   | sat r=6770066m θ=1 mdeg | debris_count=6
+[T=1380000ms] T1 [PHYSICS]   | sat r=6770066m θ=1 mdeg | debris_count=6
+[T=1381000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5814 size_cm=15 dr_m=5814 dtheta_mdeg=0 risk_confidence=0.8626
+  [risk-item] debris_id=2 class=WATCH proximity=5114 size_cm=8 dr_m=5114 dtheta_mdeg=49 risk_confidence=0.7469
+  [risk-item] debris_id=3 class=WATCH proximity=10058 size_cm=25 dr_m=9934 dtheta_mdeg=24999 risk_confidence=0.8573
+  [risk-item] debris_id=5 class=WATCH proximity=5737 size_cm=10 dr_m=5737 dtheta_mdeg=1 risk_confidence=0.7823
+  [risk-item] debris_id=6 class=WATCH proximity=28422 size_cm=40 dr_m=28272 dtheta_mdeg=30001 risk_confidence=0.2042
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1383000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.1705
+
+[T=1384000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00147E18 r=00674C5C th=00000001 hr=0 dv=0 dr=0 cpu=76.14% [CRC:31FF G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0014CC38 r=00674D2B th=00000001 hr=0 dv=0 dr=0 cpu=76.09% [CRC:ACA8 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=00151A58 r=00674D92 th=00000001 hr=0 dv=0 dr=0 cpu=76.04% [CRC:8AAA G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1385000ms] T1 [PHYSICS]   | sat r=6770066m θ=1 mdeg | debris_count=6
+[T=1390000ms] T1 [PHYSICS]   | sat r=6770170m θ=1 mdeg | debris_count=6
+[T=1391000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5920 size_cm=15 dr_m=5920 dtheta_mdeg=0 risk_confidence=0.8601
+  [risk-item] debris_id=2 class=WATCH proximity=5220 size_cm=8 dr_m=5220 dtheta_mdeg=49 risk_confidence=0.7393
+  [risk-item] debris_id=3 class=WATCH proximity=9954 size_cm=25 dr_m=9830 dtheta_mdeg=24999 risk_confidence=0.8588
+  [risk-item] debris_id=5 class=WATCH proximity=5841 size_cm=10 dr_m=5841 dtheta_mdeg=1 risk_confidence=0.7769
+  [risk-item] debris_id=6 class=WATCH proximity=28306 size_cm=40 dr_m=28156 dtheta_mdeg=30001 risk_confidence=0.2020
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1395000ms] T1 [PHYSICS]   | sat r=6770170m θ=1 mdeg | debris_count=6
+[T=1400000ms] T1 [PHYSICS]   | sat r=6770170m θ=1 mdeg | debris_count=6
+[T=1401000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=5922 size_cm=15 dr_m=5922 dtheta_mdeg=0 risk_confidence=0.8601
+  [risk-item] debris_id=2 class=WATCH proximity=5222 size_cm=8 dr_m=5222 dtheta_mdeg=49 risk_confidence=0.7392
+  [risk-item] debris_id=3 class=WATCH proximity=9954 size_cm=25 dr_m=9830 dtheta_mdeg=24999 risk_confidence=0.8588
+  [risk-item] debris_id=5 class=WATCH proximity=5841 size_cm=10 dr_m=5841 dtheta_mdeg=1 risk_confidence=0.7769
+  [risk-item] debris_id=6 class=WATCH proximity=28294 size_cm=40 dr_m=28144 dtheta_mdeg=30001 risk_confidence=0.2018
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1403000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.1876
+[T=1405000ms] T1 [PHYSICS]   | sat r=6770273m θ=1 mdeg | debris_count=6
+[T=1410000ms] T1 [PHYSICS]   | sat r=6770273m θ=1 mdeg | debris_count=6
+[T=1411000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6027 size_cm=15 dr_m=6027 dtheta_mdeg=0 risk_confidence=0.8575
+  [risk-item] debris_id=2 class=WATCH proximity=5327 size_cm=8 dr_m=5327 dtheta_mdeg=49 risk_confidence=0.7315
+  [risk-item] debris_id=3 class=WATCH proximity=9851 size_cm=25 dr_m=9727 dtheta_mdeg=24999 risk_confidence=0.8603
+  [risk-item] debris_id=5 class=WATCH proximity=5944 size_cm=10 dr_m=5944 dtheta_mdeg=1 risk_confidence=0.7715
+  [risk-item] debris_id=6 class=WATCH proximity=28179 size_cm=40 dr_m=28029 dtheta_mdeg=30001 risk_confidence=0.1996
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1415000ms] T1 [PHYSICS]   | sat r=6770273m θ=1 mdeg | debris_count=6
+[T=1420000ms] T1 [PHYSICS]   | sat r=6770376m θ=1 mdeg | debris_count=6
+[T=1421000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6132 size_cm=15 dr_m=6132 dtheta_mdeg=0 risk_confidence=0.8549
+  [risk-item] debris_id=2 class=WATCH proximity=5432 size_cm=8 dr_m=5432 dtheta_mdeg=49 risk_confidence=0.7237
+  [risk-item] debris_id=3 class=WATCH proximity=9748 size_cm=25 dr_m=9624 dtheta_mdeg=24999 risk_confidence=0.8618
+  [risk-item] debris_id=5 class=WATCH proximity=6047 size_cm=10 dr_m=6047 dtheta_mdeg=1 risk_confidence=0.7660
+  [risk-item] debris_id=6 class=WATCH proximity=28064 size_cm=40 dr_m=27914 dtheta_mdeg=30001 risk_confidence=0.1975
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1423000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.2013
+[T=1425000ms] T1 [PHYSICS]   | sat r=6770376m θ=1 mdeg | debris_count=6
+[T=1430000ms] T1 [PHYSICS]   | sat r=6770376m θ=1 mdeg | debris_count=6
+[T=1431000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6134 size_cm=15 dr_m=6134 dtheta_mdeg=0 risk_confidence=0.8549
+  [risk-item] debris_id=2 class=WATCH proximity=5434 size_cm=8 dr_m=5434 dtheta_mdeg=49 risk_confidence=0.7236
+  [risk-item] debris_id=3 class=WATCH proximity=9748 size_cm=25 dr_m=9624 dtheta_mdeg=24999 risk_confidence=0.8618
+  [risk-item] debris_id=5 class=WATCH proximity=6047 size_cm=10 dr_m=6047 dtheta_mdeg=1 risk_confidence=0.7660
+  [risk-item] debris_id=6 class=WATCH proximity=28052 size_cm=40 dr_m=27902 dtheta_mdeg=30001 risk_confidence=0.1972
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1435000ms] T1 [PHYSICS]   | sat r=6770480m θ=1 mdeg | debris_count=6
+[T=1440000ms] T1 [PHYSICS]   | sat r=6770480m θ=1 mdeg | debris_count=6
+[T=1441000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6240 size_cm=15 dr_m=6240 dtheta_mdeg=0 risk_confidence=0.8522
+  [risk-item] debris_id=2 class=WATCH proximity=5540 size_cm=8 dr_m=5540 dtheta_mdeg=49 risk_confidence=0.7155
+  [risk-item] debris_id=3 class=WATCH proximity=9644 size_cm=25 dr_m=9520 dtheta_mdeg=24999 risk_confidence=0.8633
+  [risk-item] debris_id=5 class=WATCH proximity=6151 size_cm=10 dr_m=6151 dtheta_mdeg=1 risk_confidence=0.7603
+  [risk-item] debris_id=6 class=WATCH proximity=27936 size_cm=40 dr_m=27786 dtheta_mdeg=30001 risk_confidence=0.1951
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1443000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.2149
+
+[T=1444000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00156878 r=00674DFA th=00000001 hr=0 dv=0 dr=0 cpu=76.02% [CRC:2381 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0015B698 r=00674EC8 th=00000001 hr=0 dv=0 dr=0 cpu=75.97% [CRC:838D G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=001604B8 r=00674F30 th=00000001 hr=0 dv=0 dr=0 cpu=75.92% [CRC:3786 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1445000ms] T1 [PHYSICS]   | sat r=6770583m θ=1 mdeg | debris_count=6
+[T=1450000ms] T1 [PHYSICS]   | sat r=6770583m θ=1 mdeg | debris_count=6
+[T=1451000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6345 size_cm=15 dr_m=6345 dtheta_mdeg=0 risk_confidence=0.8495
+  [risk-item] debris_id=2 class=WATCH proximity=5645 size_cm=8 dr_m=5645 dtheta_mdeg=49 risk_confidence=0.7074
+  [risk-item] debris_id=3 class=WATCH proximity=9541 size_cm=25 dr_m=9417 dtheta_mdeg=24999 risk_confidence=0.8647
+  [risk-item] debris_id=5 class=WATCH proximity=6254 size_cm=10 dr_m=6254 dtheta_mdeg=1 risk_confidence=0.7547
+  [risk-item] debris_id=6 class=WATCH proximity=27821 size_cm=40 dr_m=27671 dtheta_mdeg=30001 risk_confidence=0.1930
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1455000ms] T1 [PHYSICS]   | sat r=6770583m θ=1 mdeg | debris_count=6
+[T=1460000ms] T1 [PHYSICS]   | sat r=6770686m θ=1 mdeg | debris_count=6
+[T=1461000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6450 size_cm=15 dr_m=6450 dtheta_mdeg=0 risk_confidence=0.8468
+  [risk-item] debris_id=2 class=WATCH proximity=5750 size_cm=8 dr_m=5750 dtheta_mdeg=49 risk_confidence=0.6992
+  [risk-item] debris_id=3 class=WATCH proximity=9438 size_cm=25 dr_m=9314 dtheta_mdeg=24999 risk_confidence=0.8662
+  [risk-item] debris_id=5 class=WATCH proximity=6357 size_cm=10 dr_m=6357 dtheta_mdeg=1 risk_confidence=0.7489
+  [risk-item] debris_id=6 class=WATCH proximity=27706 size_cm=40 dr_m=27556 dtheta_mdeg=30001 risk_confidence=0.1909
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1463000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.2320
+[T=1465000ms] T1 [PHYSICS]   | sat r=6770686m θ=1 mdeg | debris_count=6
+[T=1470000ms] T1 [PHYSICS]   | sat r=6770686m θ=1 mdeg | debris_count=6
+[T=1471000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6452 size_cm=15 dr_m=6452 dtheta_mdeg=0 risk_confidence=0.8468
+  [risk-item] debris_id=2 class=WATCH proximity=5752 size_cm=8 dr_m=5752 dtheta_mdeg=49 risk_confidence=0.6991
+  [risk-item] debris_id=3 class=WATCH proximity=9438 size_cm=25 dr_m=9314 dtheta_mdeg=24999 risk_confidence=0.8662
+  [risk-item] debris_id=5 class=WATCH proximity=6357 size_cm=10 dr_m=6357 dtheta_mdeg=1 risk_confidence=0.7489
+  [risk-item] debris_id=6 class=WATCH proximity=27694 size_cm=40 dr_m=27544 dtheta_mdeg=30001 risk_confidence=0.1907
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1475000ms] T1 [PHYSICS]   | sat r=6770790m θ=1 mdeg | debris_count=6
+[T=1480000ms] T1 [PHYSICS]   | sat r=6770790m θ=1 mdeg | debris_count=6
+[T=1481000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6558 size_cm=15 dr_m=6558 dtheta_mdeg=0 risk_confidence=0.8440
+  [risk-item] debris_id=2 class=WATCH proximity=5858 size_cm=8 dr_m=5858 dtheta_mdeg=49 risk_confidence=0.6906
+  [risk-item] debris_id=3 class=WATCH proximity=9334 size_cm=25 dr_m=9210 dtheta_mdeg=24999 risk_confidence=0.8676
+  [risk-item] debris_id=5 class=WATCH proximity=6461 size_cm=10 dr_m=6461 dtheta_mdeg=1 risk_confidence=0.7430
+  [risk-item] debris_id=6 class=WATCH proximity=27578 size_cm=40 dr_m=27428 dtheta_mdeg=30001 risk_confidence=0.1886
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1483000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.2457
+[T=1485000ms] T1 [PHYSICS]   | sat r=6770790m θ=1 mdeg | debris_count=6
+[T=1490000ms] T1 [PHYSICS]   | sat r=6770893m θ=1 mdeg | debris_count=6
+[T=1491000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6663 size_cm=15 dr_m=6663 dtheta_mdeg=0 risk_confidence=0.8412
+  [risk-item] debris_id=2 class=WATCH proximity=5963 size_cm=8 dr_m=5963 dtheta_mdeg=49 risk_confidence=0.6822
+  [risk-item] debris_id=3 class=WATCH proximity=9231 size_cm=25 dr_m=9107 dtheta_mdeg=24999 risk_confidence=0.8690
+  [risk-item] debris_id=5 class=WATCH proximity=6564 size_cm=10 dr_m=6564 dtheta_mdeg=1 risk_confidence=0.7371
+  [risk-item] debris_id=6 class=WATCH proximity=27463 size_cm=40 dr_m=27313 dtheta_mdeg=30001 risk_confidence=0.1865
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1495000ms] T1 [PHYSICS]   | sat r=6770893m θ=1 mdeg | debris_count=6
+[T=1500000ms] T1 [PHYSICS]   | sat r=6770893m θ=1 mdeg | debris_count=6
+[T=1501000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6665 size_cm=15 dr_m=6665 dtheta_mdeg=0 risk_confidence=0.8412
+  [risk-item] debris_id=2 class=WATCH proximity=5965 size_cm=8 dr_m=5965 dtheta_mdeg=49 risk_confidence=0.6820
+  [risk-item] debris_id=3 class=WATCH proximity=9231 size_cm=25 dr_m=9107 dtheta_mdeg=24999 risk_confidence=0.8690
+  [risk-item] debris_id=5 class=WATCH proximity=6564 size_cm=10 dr_m=6564 dtheta_mdeg=1 risk_confidence=0.7371
+  [risk-item] debris_id=6 class=WATCH proximity=27451 size_cm=40 dr_m=27301 dtheta_mdeg=30001 risk_confidence=0.1863
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1503000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.2593
+
+[T=1504000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=001652D8 r=00674FFE th=00000001 hr=0 dv=0 dr=0 cpu=75.90% [CRC:A508 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=0016A0F8 r=00675066 th=00000001 hr=0 dv=0 dr=0 cpu=75.86% [CRC:6735 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0016EF18 r=006750CD th=00000001 hr=0 dv=0 dr=0 cpu=75.81% [CRC:5BEC G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1505000ms] T1 [PHYSICS]   | sat r=6770996m θ=1 mdeg | debris_count=6
+[T=1510000ms] T1 [PHYSICS]   | sat r=6770996m θ=1 mdeg | debris_count=6
+[T=1511000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6770 size_cm=15 dr_m=6770 dtheta_mdeg=0 risk_confidence=0.8383
+  [risk-item] debris_id=2 class=WATCH proximity=6070 size_cm=8 dr_m=6070 dtheta_mdeg=49 risk_confidence=0.6734
+  [risk-item] debris_id=3 class=WATCH proximity=9128 size_cm=25 dr_m=9004 dtheta_mdeg=24999 risk_confidence=0.8704
+  [risk-item] debris_id=5 class=WATCH proximity=6667 size_cm=10 dr_m=6667 dtheta_mdeg=1 risk_confidence=0.7310
+  [risk-item] debris_id=6 class=WATCH proximity=27336 size_cm=40 dr_m=27186 dtheta_mdeg=30001 risk_confidence=0.1843
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1515000ms] T1 [PHYSICS]   | sat r=6771099m θ=1 mdeg | debris_count=6
+[T=1520000ms] T1 [PHYSICS]   | sat r=6771099m θ=1 mdeg | debris_count=6
+[T=1521000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6875 size_cm=15 dr_m=6875 dtheta_mdeg=0 risk_confidence=0.8355
+  [risk-item] debris_id=2 class=WATCH proximity=6175 size_cm=8 dr_m=6175 dtheta_mdeg=49 risk_confidence=0.6647
+  [risk-item] debris_id=3 class=WATCH proximity=9025 size_cm=25 dr_m=8901 dtheta_mdeg=24999 risk_confidence=0.8718
+  [risk-item] debris_id=5 class=WATCH proximity=6770 size_cm=10 dr_m=6770 dtheta_mdeg=1 risk_confidence=0.7249
+  [risk-item] debris_id=6 class=WATCH proximity=27221 size_cm=40 dr_m=27071 dtheta_mdeg=30001 risk_confidence=0.1823
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1523000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.2764
+[T=1525000ms] T1 [PHYSICS]   | sat r=6771099m θ=1 mdeg | debris_count=6
+[T=1530000ms] T1 [PHYSICS]   | sat r=6771203m θ=1 mdeg | debris_count=6
+[T=1531000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6981 size_cm=15 dr_m=6981 dtheta_mdeg=0 risk_confidence=0.8326
+  [risk-item] debris_id=2 class=WATCH proximity=6281 size_cm=8 dr_m=6281 dtheta_mdeg=49 risk_confidence=0.6558
+  [risk-item] debris_id=3 class=WATCH proximity=8921 size_cm=25 dr_m=8797 dtheta_mdeg=24999 risk_confidence=0.8732
+  [risk-item] debris_id=5 class=WATCH proximity=6874 size_cm=10 dr_m=6874 dtheta_mdeg=1 risk_confidence=0.7186
+  [risk-item] debris_id=6 class=WATCH proximity=27105 size_cm=40 dr_m=26955 dtheta_mdeg=30001 risk_confidence=0.1802
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1535000ms] T1 [PHYSICS]   | sat r=6771203m θ=1 mdeg | debris_count=6
+[T=1540000ms] T1 [PHYSICS]   | sat r=6771203m θ=1 mdeg | debris_count=6
+[T=1541000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=6983 size_cm=15 dr_m=6983 dtheta_mdeg=0 risk_confidence=0.8325
+  [risk-item] debris_id=2 class=WATCH proximity=6283 size_cm=8 dr_m=6283 dtheta_mdeg=49 risk_confidence=0.6556
+  [risk-item] debris_id=3 class=WATCH proximity=8921 size_cm=25 dr_m=8797 dtheta_mdeg=24999 risk_confidence=0.8732
+  [risk-item] debris_id=5 class=WATCH proximity=6874 size_cm=10 dr_m=6874 dtheta_mdeg=1 risk_confidence=0.7186
+  [risk-item] debris_id=6 class=WATCH proximity=27093 size_cm=40 dr_m=26943 dtheta_mdeg=30001 risk_confidence=0.1800
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1543000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.2901
+[T=1545000ms] T1 [PHYSICS]   | sat r=6771306m θ=1 mdeg | debris_count=6
+[T=1550000ms] T1 [PHYSICS]   | sat r=6771306m θ=1 mdeg | debris_count=6
+[T=1551000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7088 size_cm=15 dr_m=7088 dtheta_mdeg=0 risk_confidence=0.8295
+  [risk-item] debris_id=2 class=WATCH proximity=6388 size_cm=8 dr_m=6388 dtheta_mdeg=49 risk_confidence=0.6467
+  [risk-item] debris_id=3 class=WATCH proximity=8818 size_cm=25 dr_m=8694 dtheta_mdeg=24999 risk_confidence=0.8745
+  [risk-item] debris_id=5 class=WATCH proximity=6977 size_cm=10 dr_m=6977 dtheta_mdeg=1 risk_confidence=0.7123
+  [risk-item] debris_id=6 class=WATCH proximity=26978 size_cm=40 dr_m=26828 dtheta_mdeg=30001 risk_confidence=0.1780
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1555000ms] T1 [PHYSICS]   | sat r=6771306m θ=1 mdeg | debris_count=6
+[T=1560000ms] T1 [PHYSICS]   | sat r=6771409m θ=1 mdeg | debris_count=6
+[T=1561000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7193 size_cm=15 dr_m=7193 dtheta_mdeg=0 risk_confidence=0.8266
+  [risk-item] debris_id=2 class=WATCH proximity=6493 size_cm=8 dr_m=6493 dtheta_mdeg=49 risk_confidence=0.6376
+  [risk-item] debris_id=3 class=WATCH proximity=8715 size_cm=25 dr_m=8591 dtheta_mdeg=24999 risk_confidence=0.8759
+  [risk-item] debris_id=5 class=WATCH proximity=7080 size_cm=10 dr_m=7080 dtheta_mdeg=1 risk_confidence=0.7060
+  [risk-item] debris_id=6 class=WATCH proximity=26863 size_cm=40 dr_m=26713 dtheta_mdeg=30001 risk_confidence=0.1761
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1563000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.3037
+
+[T=1564000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00173D38 r=0067519B th=00000001 hr=0 dv=0 dr=0 cpu=75.80% [CRC:2332 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00178B58 r=00675203 th=00000001 hr=0 dv=0 dr=0 cpu=75.75% [CRC:B7CA G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0017D978 r=006752D1 th=00000001 hr=0 dv=0 dr=0 cpu=75.71% [CRC:7F4B G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1565000ms] T1 [PHYSICS]   | sat r=6771409m θ=1 mdeg | debris_count=6
+[T=1570000ms] T1 [PHYSICS]   | sat r=6771409m θ=1 mdeg | debris_count=6
+[T=1571000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7195 size_cm=15 dr_m=7195 dtheta_mdeg=0 risk_confidence=0.8265
+  [risk-item] debris_id=2 class=WATCH proximity=6495 size_cm=8 dr_m=6495 dtheta_mdeg=49 risk_confidence=0.6374
+  [risk-item] debris_id=3 class=WATCH proximity=8715 size_cm=25 dr_m=8591 dtheta_mdeg=24999 risk_confidence=0.8759
+  [risk-item] debris_id=5 class=WATCH proximity=7080 size_cm=10 dr_m=7080 dtheta_mdeg=1 risk_confidence=0.7060
+  [risk-item] debris_id=6 class=WATCH proximity=26851 size_cm=40 dr_m=26701 dtheta_mdeg=30001 risk_confidence=0.1759
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1575000ms] T1 [PHYSICS]   | sat r=6771513m θ=1 mdeg | debris_count=6
+[T=1580000ms] T1 [PHYSICS]   | sat r=6771513m θ=1 mdeg | debris_count=6
+[T=1581000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7301 size_cm=15 dr_m=7301 dtheta_mdeg=0 risk_confidence=0.8234
+  [risk-item] debris_id=2 class=WATCH proximity=6601 size_cm=8 dr_m=6601 dtheta_mdeg=49 risk_confidence=0.6282
+  [risk-item] debris_id=3 class=WATCH proximity=8611 size_cm=25 dr_m=8487 dtheta_mdeg=24999 risk_confidence=0.8773
+  [risk-item] debris_id=5 class=WATCH proximity=7184 size_cm=10 dr_m=7184 dtheta_mdeg=1 risk_confidence=0.6994
+  [risk-item] debris_id=6 class=WATCH proximity=26735 size_cm=40 dr_m=26585 dtheta_mdeg=30001 risk_confidence=0.1739
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1583000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.3208
+[T=1585000ms] T1 [PHYSICS]   | sat r=6771513m θ=1 mdeg | debris_count=6
+[T=1590000ms] T1 [PHYSICS]   | sat r=6771616m θ=1 mdeg | debris_count=6
+[T=1591000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7406 size_cm=15 dr_m=7406 dtheta_mdeg=0 risk_confidence=0.8203
+  [risk-item] debris_id=2 class=WATCH proximity=6706 size_cm=8 dr_m=6706 dtheta_mdeg=49 risk_confidence=0.6190
+  [risk-item] debris_id=3 class=WATCH proximity=8508 size_cm=25 dr_m=8384 dtheta_mdeg=24999 risk_confidence=0.8786
+  [risk-item] debris_id=5 class=WATCH proximity=7287 size_cm=10 dr_m=7287 dtheta_mdeg=1 risk_confidence=0.6929
+  [risk-item] debris_id=6 class=WATCH proximity=26620 size_cm=40 dr_m=26470 dtheta_mdeg=30001 risk_confidence=0.1719
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1595000ms] T1 [PHYSICS]   | sat r=6771616m θ=1 mdeg | debris_count=6
+[T=1600000ms] T1 [PHYSICS]   | sat r=6771719m θ=1 mdeg | debris_count=6
+[T=1601000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7511 size_cm=15 dr_m=7511 dtheta_mdeg=0 risk_confidence=0.8172
+  [risk-item] debris_id=2 class=WATCH proximity=6811 size_cm=8 dr_m=6811 dtheta_mdeg=49 risk_confidence=0.6096
+  [risk-item] debris_id=3 class=WATCH proximity=8405 size_cm=25 dr_m=8281 dtheta_mdeg=24999 risk_confidence=0.8799
+  [risk-item] debris_id=5 class=WATCH proximity=7390 size_cm=10 dr_m=7390 dtheta_mdeg=1 risk_confidence=0.6863
+  [risk-item] debris_id=6 class=WATCH proximity=26505 size_cm=40 dr_m=26355 dtheta_mdeg=30001 risk_confidence=0.1700
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1603000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.3345
+[T=1605000ms] T1 [PHYSICS]   | sat r=6771719m θ=1 mdeg | debris_count=6
+[T=1610000ms] T1 [PHYSICS]   | sat r=6771719m θ=1 mdeg | debris_count=6
+[T=1611000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7513 size_cm=15 dr_m=7513 dtheta_mdeg=0 risk_confidence=0.8172
+  [risk-item] debris_id=2 class=WATCH proximity=6813 size_cm=8 dr_m=6813 dtheta_mdeg=49 risk_confidence=0.6095
+  [risk-item] debris_id=3 class=WATCH proximity=8405 size_cm=25 dr_m=8281 dtheta_mdeg=24999 risk_confidence=0.8799
+  [risk-item] debris_id=5 class=WATCH proximity=7390 size_cm=10 dr_m=7390 dtheta_mdeg=1 risk_confidence=0.6863
+  [risk-item] debris_id=6 class=WATCH proximity=26493 size_cm=40 dr_m=26343 dtheta_mdeg=30001 risk_confidence=0.1698
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1615000ms] T1 [PHYSICS]   | sat r=6771823m θ=1 mdeg | debris_count=6
+[T=1620000ms] T1 [PHYSICS]   | sat r=6771823m θ=1 mdeg | debris_count=6
+[T=1621000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7619 size_cm=15 dr_m=7619 dtheta_mdeg=0 risk_confidence=0.8140
+  [risk-item] debris_id=2 class=WATCH proximity=6919 size_cm=8 dr_m=6919 dtheta_mdeg=49 risk_confidence=0.6000
+  [risk-item] debris_id=3 class=WATCH proximity=8301 size_cm=25 dr_m=8177 dtheta_mdeg=24999 risk_confidence=0.8812
+  [risk-item] debris_id=5 class=WATCH proximity=7494 size_cm=10 dr_m=7494 dtheta_mdeg=1 risk_confidence=0.6796
+  [risk-item] debris_id=6 class=WATCH proximity=26377 size_cm=40 dr_m=26227 dtheta_mdeg=30001 risk_confidence=0.1679
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1623000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.3481
+
+[T=1624000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=00182798 r=00675339 th=00000001 hr=0 dv=0 dr=0 cpu=75.70% [CRC:A1F3 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=001875B8 r=00675407 th=00000001 hr=0 dv=0 dr=0 cpu=75.66% [CRC:2EE7 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0018C3D8 r=0067546F th=00000001 hr=0 dv=0 dr=0 cpu=75.62% [CRC:CB41 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1625000ms] T1 [PHYSICS]   | sat r=6771823m θ=1 mdeg | debris_count=6
+[T=1630000ms] T1 [PHYSICS]   | sat r=6771926m θ=1 mdeg | debris_count=6
+[T=1631000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7724 size_cm=15 dr_m=7724 dtheta_mdeg=0 risk_confidence=0.8108
+  [risk-item] debris_id=2 class=WATCH proximity=7024 size_cm=8 dr_m=7024 dtheta_mdeg=49 risk_confidence=0.5905
+  [risk-item] debris_id=3 class=WATCH proximity=8198 size_cm=25 dr_m=8074 dtheta_mdeg=24999 risk_confidence=0.8825
+  [risk-item] debris_id=5 class=WATCH proximity=7597 size_cm=10 dr_m=7597 dtheta_mdeg=1 risk_confidence=0.6728
+  [risk-item] debris_id=6 class=WATCH proximity=26262 size_cm=40 dr_m=26112 dtheta_mdeg=30001 risk_confidence=0.1660
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1635000ms] T1 [PHYSICS]   | sat r=6771926m θ=1 mdeg | debris_count=6
+[T=1640000ms] T1 [PHYSICS]   | sat r=6771926m θ=1 mdeg | debris_count=6
+[T=1641000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7726 size_cm=15 dr_m=7726 dtheta_mdeg=0 risk_confidence=0.8107
+  [risk-item] debris_id=2 class=WATCH proximity=7026 size_cm=8 dr_m=7026 dtheta_mdeg=49 risk_confidence=0.5903
+  [risk-item] debris_id=3 class=WATCH proximity=8198 size_cm=25 dr_m=8074 dtheta_mdeg=24999 risk_confidence=0.8825
+  [risk-item] debris_id=5 class=WATCH proximity=7597 size_cm=10 dr_m=7597 dtheta_mdeg=1 risk_confidence=0.6728
+  [risk-item] debris_id=6 class=WATCH proximity=26250 size_cm=40 dr_m=26100 dtheta_mdeg=30001 risk_confidence=0.1658
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1643000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.3652
+[T=1645000ms] T1 [PHYSICS]   | sat r=6772029m θ=1 mdeg | debris_count=6
+[T=1650000ms] T1 [PHYSICS]   | sat r=6772029m θ=1 mdeg | debris_count=6
+[T=1651000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7831 size_cm=15 dr_m=7831 dtheta_mdeg=0 risk_confidence=0.8075
+  [risk-item] debris_id=2 class=WATCH proximity=7131 size_cm=8 dr_m=7131 dtheta_mdeg=49 risk_confidence=0.5807
+  [risk-item] debris_id=3 class=WATCH proximity=8095 size_cm=25 dr_m=7971 dtheta_mdeg=24999 risk_confidence=0.8838
+  [risk-item] debris_id=5 class=WATCH proximity=7700 size_cm=10 dr_m=7700 dtheta_mdeg=1 risk_confidence=0.6660
+  [risk-item] debris_id=6 class=WATCH proximity=26135 size_cm=40 dr_m=25985 dtheta_mdeg=30001 risk_confidence=0.1640
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1655000ms] T1 [PHYSICS]   | sat r=6772029m θ=1 mdeg | debris_count=6
+[T=1660000ms] T1 [PHYSICS]   | sat r=6772133m θ=1 mdeg | debris_count=6
+[T=1661000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7937 size_cm=15 dr_m=7937 dtheta_mdeg=0 risk_confidence=0.8042
+  [risk-item] debris_id=2 class=WATCH proximity=7237 size_cm=8 dr_m=7237 dtheta_mdeg=49 risk_confidence=0.5710
+  [risk-item] debris_id=3 class=WATCH proximity=7991 size_cm=25 dr_m=7867 dtheta_mdeg=24999 risk_confidence=0.8850
+  [risk-item] debris_id=5 class=WATCH proximity=7804 size_cm=10 dr_m=7804 dtheta_mdeg=1 risk_confidence=0.6590
+  [risk-item] debris_id=6 class=WATCH proximity=26019 size_cm=40 dr_m=25869 dtheta_mdeg=30001 risk_confidence=0.1621
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1663000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.3789
+[T=1665000ms] T1 [PHYSICS]   | sat r=6772133m θ=1 mdeg | debris_count=6
+[T=1670000ms] T1 [PHYSICS]   | sat r=6772133m θ=1 mdeg | debris_count=6
+[T=1671000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=7939 size_cm=15 dr_m=7939 dtheta_mdeg=0 risk_confidence=0.8041
+  [risk-item] debris_id=2 class=WATCH proximity=7239 size_cm=8 dr_m=7239 dtheta_mdeg=49 risk_confidence=0.5709
+  [risk-item] debris_id=3 class=WATCH proximity=7991 size_cm=25 dr_m=7867 dtheta_mdeg=24999 risk_confidence=0.8850
+  [risk-item] debris_id=5 class=WATCH proximity=7804 size_cm=10 dr_m=7804 dtheta_mdeg=1 risk_confidence=0.6590
+  [risk-item] debris_id=6 class=WATCH proximity=26007 size_cm=40 dr_m=25857 dtheta_mdeg=30001 risk_confidence=0.1619
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1675000ms] T1 [PHYSICS]   | sat r=6772236m θ=1 mdeg | debris_count=6
+[T=1680000ms] T1 [PHYSICS]   | sat r=6772236m θ=1 mdeg | debris_count=6
+[T=1681000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8044 size_cm=15 dr_m=8044 dtheta_mdeg=0 risk_confidence=0.8008
+  [risk-item] debris_id=2 class=WATCH proximity=7344 size_cm=8 dr_m=7344 dtheta_mdeg=49 risk_confidence=0.5612
+  [risk-item] debris_id=3 class=WATCH proximity=7888 size_cm=25 dr_m=7764 dtheta_mdeg=24999 risk_confidence=0.8863
+  [risk-item] debris_id=5 class=WATCH proximity=7907 size_cm=10 dr_m=7907 dtheta_mdeg=1 risk_confidence=0.6520
+  [risk-item] debris_id=6 class=WATCH proximity=25892 size_cm=40 dr_m=25742 dtheta_mdeg=30001 risk_confidence=0.1601
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1683000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.3925
+
+[T=1684000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=001911F8 r=006754D6 th=00000001 hr=0 dv=0 dr=0 cpu=75.60% [CRC:ADBB G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=00196018 r=006755A5 th=00000001 hr=0 dv=0 dr=0 cpu=75.57% [CRC:EDAA G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=0019AE38 r=0067560C th=00000001 hr=0 dv=0 dr=0 cpu=75.53% [CRC:2C6A G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1685000ms] T1 [PHYSICS]   | sat r=6772236m θ=1 mdeg | debris_count=6
+[T=1690000ms] T1 [PHYSICS]   | sat r=6772339m θ=1 mdeg | debris_count=6
+[T=1691000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8149 size_cm=15 dr_m=8149 dtheta_mdeg=0 risk_confidence=0.7974
+  [risk-item] debris_id=2 class=WATCH proximity=7449 size_cm=8 dr_m=7449 dtheta_mdeg=49 risk_confidence=0.5515
+  [risk-item] debris_id=3 class=WATCH proximity=7785 size_cm=25 dr_m=7661 dtheta_mdeg=24999 risk_confidence=0.8875
+  [risk-item] debris_id=5 class=WATCH proximity=8010 size_cm=10 dr_m=8010 dtheta_mdeg=1 risk_confidence=0.6449
+  [risk-item] debris_id=6 class=WATCH proximity=25777 size_cm=40 dr_m=25627 dtheta_mdeg=30001 risk_confidence=0.1583
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1695000ms] T1 [PHYSICS]   | sat r=6772339m θ=1 mdeg | debris_count=6
+[T=1700000ms] T1 [PHYSICS]   | sat r=6772339m θ=1 mdeg | debris_count=6
+[T=1701000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8151 size_cm=15 dr_m=8151 dtheta_mdeg=0 risk_confidence=0.7973
+  [risk-item] debris_id=2 class=WATCH proximity=7451 size_cm=8 dr_m=7451 dtheta_mdeg=49 risk_confidence=0.5513
+  [risk-item] debris_id=3 class=WATCH proximity=7785 size_cm=25 dr_m=7661 dtheta_mdeg=24999 risk_confidence=0.8875
+  [risk-item] debris_id=5 class=WATCH proximity=8010 size_cm=10 dr_m=8010 dtheta_mdeg=1 risk_confidence=0.6449
+  [risk-item] debris_id=6 class=WATCH proximity=25765 size_cm=40 dr_m=25615 dtheta_mdeg=30001 risk_confidence=0.1581
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1703000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.4096
+[T=1705000ms] T1 [PHYSICS]   | sat r=6772443m θ=1 mdeg | debris_count=6
+[T=1710000ms] T1 [PHYSICS]   | sat r=6772443m θ=1 mdeg | debris_count=6
+[T=1711000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8257 size_cm=15 dr_m=8257 dtheta_mdeg=0 risk_confidence=0.7939
+  [risk-item] debris_id=2 class=WATCH proximity=7557 size_cm=8 dr_m=7557 dtheta_mdeg=49 risk_confidence=0.5414
+  [risk-item] debris_id=3 class=WATCH proximity=7681 size_cm=25 dr_m=7557 dtheta_mdeg=24999 risk_confidence=0.8888
+  [risk-item] debris_id=5 class=WATCH proximity=8114 size_cm=10 dr_m=8114 dtheta_mdeg=1 risk_confidence=0.6378
+  [risk-item] debris_id=6 class=WATCH proximity=25649 size_cm=40 dr_m=25499 dtheta_mdeg=30001 risk_confidence=0.1563
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1715000ms] T1 [PHYSICS]   | sat r=6772443m θ=1 mdeg | debris_count=6
+[T=1720000ms] T1 [PHYSICS]   | sat r=6772546m θ=1 mdeg | debris_count=6
+[T=1721000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8362 size_cm=15 dr_m=8362 dtheta_mdeg=0 risk_confidence=0.7904
+  [risk-item] debris_id=2 class=WATCH proximity=7662 size_cm=8 dr_m=7662 dtheta_mdeg=49 risk_confidence=0.5316
+  [risk-item] debris_id=3 class=WATCH proximity=7578 size_cm=25 dr_m=7454 dtheta_mdeg=24999 risk_confidence=0.8900
+  [risk-item] debris_id=5 class=WATCH proximity=8217 size_cm=10 dr_m=8217 dtheta_mdeg=1 risk_confidence=0.6306
+  [risk-item] debris_id=6 class=WATCH proximity=25534 size_cm=40 dr_m=25384 dtheta_mdeg=30001 risk_confidence=0.1545
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1723000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.4233
+[T=1725000ms] T1 [PHYSICS]   | sat r=6772546m θ=1 mdeg | debris_count=6
+[T=1730000ms] T1 [PHYSICS]   | sat r=6772546m θ=1 mdeg | debris_count=6
+[T=1731000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8364 size_cm=15 dr_m=8364 dtheta_mdeg=0 risk_confidence=0.7904
+  [risk-item] debris_id=2 class=WATCH proximity=7664 size_cm=8 dr_m=7664 dtheta_mdeg=49 risk_confidence=0.5314
+  [risk-item] debris_id=3 class=WATCH proximity=7578 size_cm=25 dr_m=7454 dtheta_mdeg=24999 risk_confidence=0.8900
+  [risk-item] debris_id=5 class=WATCH proximity=8217 size_cm=10 dr_m=8217 dtheta_mdeg=1 risk_confidence=0.6306
+  [risk-item] debris_id=6 class=WATCH proximity=25522 size_cm=40 dr_m=25372 dtheta_mdeg=30001 risk_confidence=0.1543
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1735000ms] T1 [PHYSICS]   | sat r=6772649m θ=1 mdeg | debris_count=6
+[T=1740000ms] T1 [PHYSICS]   | sat r=6772649m θ=1 mdeg | debris_count=6
+[T=1741000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8469 size_cm=15 dr_m=8469 dtheta_mdeg=0 risk_confidence=0.7869
+  [risk-item] debris_id=2 class=WATCH proximity=7769 size_cm=8 dr_m=7769 dtheta_mdeg=49 risk_confidence=0.5216
+  [risk-item] debris_id=3 class=WATCH proximity=7475 size_cm=25 dr_m=7351 dtheta_mdeg=24999 risk_confidence=0.8912
+  [risk-item] debris_id=5 class=WATCH proximity=8320 size_cm=10 dr_m=8320 dtheta_mdeg=1 risk_confidence=0.6234
+  [risk-item] debris_id=6 class=WATCH proximity=25407 size_cm=40 dr_m=25257 dtheta_mdeg=30001 risk_confidence=0.1526
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1743000ms] T4 [DATALOG]   | ring_buffer count=3/16 high_risk=0 energy_mj=1.4369
+
+[T=1744000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=0019FC58 r=00675673 th=00000001 hr=0 dv=0 dr=0 cpu=75.52% [CRC:0388 G]
+  [TX-FRAME] #02 [SYNC:0xAA55] ts=001A4A78 r=00675742 th=00000001 hr=0 dv=0 dr=0 cpu=75.49% [CRC:1D48 G]
+  [TX-FRAME] #03 [SYNC:0xAA55] ts=001A9898 r=006757A9 th=00000001 hr=0 dv=0 dr=0 cpu=75.45% [CRC:6EA7 G]
+  --- TX WINDOW CLOSED (3 packets) ---
+
+[T=1745000ms] T1 [PHYSICS]   | sat r=6772649m θ=1 mdeg | debris_count=6
+[T=1750000ms] T1 [PHYSICS]   | sat r=6772752m θ=1 mdeg | debris_count=6
+[T=1751000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8574 size_cm=15 dr_m=8574 dtheta_mdeg=0 risk_confidence=0.7833
+  [risk-item] debris_id=2 class=WATCH proximity=7874 size_cm=8 dr_m=7874 dtheta_mdeg=49 risk_confidence=0.5118
+  [risk-item] debris_id=3 class=WATCH proximity=7372 size_cm=25 dr_m=7248 dtheta_mdeg=24999 risk_confidence=0.8924
+  [risk-item] debris_id=5 class=WATCH proximity=8423 size_cm=10 dr_m=8423 dtheta_mdeg=1 risk_confidence=0.6161
+  [risk-item] debris_id=6 class=WATCH proximity=25292 size_cm=40 dr_m=25142 dtheta_mdeg=30001 risk_confidence=0.1508
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1755000ms] T1 [PHYSICS]   | sat r=6772752m θ=1 mdeg | debris_count=6
+[T=1760000ms] T1 [PHYSICS]   | sat r=6772752m θ=1 mdeg | debris_count=6
+[T=1761000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8576 size_cm=15 dr_m=8576 dtheta_mdeg=0 risk_confidence=0.7832
+  [risk-item] debris_id=2 class=WATCH proximity=7876 size_cm=8 dr_m=7876 dtheta_mdeg=49 risk_confidence=0.5116
+  [risk-item] debris_id=3 class=WATCH proximity=7372 size_cm=25 dr_m=7248 dtheta_mdeg=24999 risk_confidence=0.8924
+  [risk-item] debris_id=5 class=WATCH proximity=8423 size_cm=10 dr_m=8423 dtheta_mdeg=1 risk_confidence=0.6161
+  [risk-item] debris_id=6 class=WATCH proximity=25280 size_cm=40 dr_m=25130 dtheta_mdeg=30001 risk_confidence=0.1507
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1763000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=1.4540
+[T=1765000ms] T1 [PHYSICS]   | sat r=6772856m θ=1 mdeg | debris_count=6
+[T=1770000ms] T1 [PHYSICS]   | sat r=6772856m θ=1 mdeg | debris_count=6
+[T=1771000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8682 size_cm=15 dr_m=8682 dtheta_mdeg=0 risk_confidence=0.7796
+  [risk-item] debris_id=2 class=WATCH proximity=7982 size_cm=8 dr_m=7982 dtheta_mdeg=49 risk_confidence=0.5017
+  [risk-item] debris_id=3 class=WATCH proximity=7268 size_cm=25 dr_m=7144 dtheta_mdeg=24999 risk_confidence=0.8936
+  [risk-item] debris_id=5 class=WATCH proximity=8527 size_cm=10 dr_m=8527 dtheta_mdeg=1 risk_confidence=0.6087
+  [risk-item] debris_id=6 class=WATCH proximity=25164 size_cm=40 dr_m=25014 dtheta_mdeg=30001 risk_confidence=0.1489
+  [risk-summary] high_risk=0 watch=5 safe=1
+[T=1775000ms] T1 [PHYSICS]   | sat r=6772856m θ=1 mdeg | debris_count=6
+[T=1780000ms] T1 [PHYSICS]   | sat r=6772959m θ=1 mdeg | debris_count=6
+[T=1781000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8787 size_cm=15 dr_m=8787 dtheta_mdeg=0 risk_confidence=0.7760
+  [risk-item] debris_id=3 class=WATCH proximity=7165 size_cm=25 dr_m=7041 dtheta_mdeg=24999 risk_confidence=0.8947
+  [risk-item] debris_id=5 class=WATCH proximity=8630 size_cm=10 dr_m=8630 dtheta_mdeg=1 risk_confidence=0.6013
+  [risk-item] debris_id=6 class=WATCH proximity=25049 size_cm=40 dr_m=24899 dtheta_mdeg=30001 risk_confidence=0.1472
+  [risk-summary] high_risk=0 watch=4 safe=2
+[T=1783000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=0 energy_mj=1.4677
+[T=1785000ms] T1 [PHYSICS]   | sat r=6772959m θ=1 mdeg | debris_count=6
+[T=1790000ms] T1 [PHYSICS]   | sat r=6772959m θ=1 mdeg | debris_count=6
+[T=1791000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=WATCH proximity=8789 size_cm=15 dr_m=8789 dtheta_mdeg=0 risk_confidence=0.7759
+  [risk-item] debris_id=3 class=WATCH proximity=7165 size_cm=25 dr_m=7041 dtheta_mdeg=24999 risk_confidence=0.8947
+  [risk-item] debris_id=5 class=WATCH proximity=8630 size_cm=10 dr_m=8630 dtheta_mdeg=1 risk_confidence=0.6013
+  [risk-item] debris_id=6 class=WATCH proximity=25037 size_cm=40 dr_m=24887 dtheta_mdeg=30001 risk_confidence=0.1471
+  [risk-summary] high_risk=0 watch=4 safe=2
+[T=1795000ms] T1 [PHYSICS]   | sat r=6773062m θ=1 mdeg | debris_count=6
+
+[TELEMETRY-REPORT] timestamp=1800000_ms (FINAL)
+  [satellite-state] r_m=6773062 theta_mdeg=1
+
+==================================================
+           FINAL RESOURCE REPORT
+==================================================
+[CPU-UTILIZATION]
+  cpu_utilization_pct=75.30
+  active_cycles=3251450
+  sleep_cycles=1066000
+  radio_cycles=15000
+  total_cycles=4317450
+
+[PER-TASK-CYCLES]
+  task_orbit_cycles=648000
+  task_risk_cycles=2376000
+  task_maneuver_cycles=148000
+  task_telemetry_cycles=45000
+  task_tx_cycles=12000
+
+[PCPI-ML-ACCELERATOR]
+  ml_accel_calls=898
+  ml_accel_cycles=22450
+[ENERGY-BUDGET]
+  estimated_energy_mj=14763.0000
+  budget_mj=150000.0000
+  remaining_energy_mj=135237.0000
+  battery_status=HEALTHY
+
+[OVERRUNS]
+  cycle_overrun_events=0
+==================================================
+Simulation complete.

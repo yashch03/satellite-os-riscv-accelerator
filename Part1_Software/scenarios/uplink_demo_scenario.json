@@ -1,0 +1,59 @@
+{
+  "simulation_parameters": {
+    "horizon_s": 60,
+    "decision_step_s": 10,
+    "energy_budget_mj": 20000
+  },
+  "satellite_initial_state": {
+    "r_m": 6771000,
+    "theta_deg": 0.0,
+    "omega_rad_s": 0.001093,
+    "semi_major_axis_km": 6771.0,
+    "eccentricity": 0.001,
+    "mean_anomaly_rad": 0.0
+  },
+  "debris_catalog": [
+    {
+      "id": 1,
+      "r_m": 6800000,
+      "theta_deg": 90.0,
+      "vr_cms": 5,
+      "vt_cms": 10,
+      "size_cm": 12,
+      "note": "Starts distant/SAFE — an uplink revision at T=20s puts it on a HIGH-RISK collision course"
+    },
+    {
+      "id": 2,
+      "r_m": 6900000,
+      "theta_deg": 270.0,
+      "vr_cms": 0,
+      "vt_cms": 0,
+      "size_cm": 8,
+      "note": "Stays SAFE throughout — control object, unaffected by uplinks"
+    }
+  ],
+  "uplink_updates": {
+    "20000": [
+      {
+        "id": 1,
+        "r_m": 6764400,
+        "theta_deg": 0.0004,
+        "vr_cms": -15,
+        "vt_cms": 25,
+        "size_cm": 12,
+        "note": "REVISED state for existing debris #1: ground tracking now places it ~100m away, inbound — HIGH-RISK"
+      }
+    ],
+    "40000": [
+      {
+        "id": 999,
+        "r_m": 6764450,
+        "theta_deg": -0.0003,
+        "vr_cms": 8,
+        "vt_cms": -12,
+        "size_cm": 18,
+        "note": "NEW object: newly-detected fragment reported by ground at T=40s, already close"
+      }
+    ]
+  }
+}

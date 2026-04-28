@@ -1,0 +1,71 @@
+{
+  "simulation_parameters": {
+    "horizon_s": 1800,
+    "decision_step_s": 10,
+    "energy_budget_mj": 150000
+  },
+  "satellite_initial_state": {
+    "r_m": 6771000,
+    "theta_deg": 0.0,
+    "omega_rad_s": 0.001093,
+    "semi_major_axis_km": 6771.0,
+    "eccentricity": 0.001,
+    "mean_anomaly_rad": 0.0
+  },
+  "debris_catalog": [
+    {
+      "id": 1,
+      "r_m": 6764529,
+      "theta_deg": 0.001,
+      "vr_cms": -30,
+      "vt_cms": 50,
+      "size_cm": 15,
+      "note": "300m away radially — HIGH-RISK immediately (threshold=1500m)"
+    },
+    {
+      "id": 2,
+      "r_m": 6765229,
+      "theta_deg": 0.05,
+      "vr_cms": -20,
+      "vt_cms": 80,
+      "size_cm": 8,
+      "note": "1000m away — WATCH zone (threshold=800m for HIGH, 8000m for WATCH)"
+    },
+    {
+      "id": 3,
+      "r_m": 6780000,
+      "theta_deg": 25.0,
+      "vr_cms": 10,
+      "vt_cms": -50,
+      "size_cm": 25,
+      "note": "Far diverging debris — SAFE"
+    },
+    {
+      "id": 4,
+      "r_m": 6760000,
+      "theta_deg": 180.0,
+      "vr_cms": 40,
+      "vt_cms": 60,
+      "size_cm": 5,
+      "note": "Opposite side of orbit — SAFE"
+    },
+    {
+      "id": 5,
+      "r_m": 6764329,
+      "theta_deg": 0.0005,
+      "vr_cms": -10,
+      "vt_cms": 20,
+      "size_cm": 10,
+      "note": "100m away — HIGH-RISK (threshold=1000m)"
+    },
+    {
+      "id": 6,
+      "r_m": 6800000,
+      "theta_deg": 330.0,
+      "vr_cms": -120,
+      "vt_cms": 200,
+      "size_cm": 40,
+      "note": "Spent rocket stage far away — SAFE"
+    }
+  ]
+}

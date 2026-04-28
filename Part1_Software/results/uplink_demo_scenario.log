@@ -1,0 +1,106 @@
+==============================================
+ Satellite OS — Debris-Avoidance RTOS Simulator
+==============================================
+
+[SCENARIO] Loading from 'Part1_Software/scenarios/uplink_demo_scenario.json' ...
+[SCENARIO] horizon=60000 ms  debris=2  budget=20000.00 mJ
+[SCENARIO] uplink_updates=2 scheduled event(s)
+[SCENARIO-PARAMETERS]
+[SCENARIO-PARAMETERS]
+  horizon_ms=60000
+  decision_step_ms=10000
+  energy_budget_mj=20000.00
+  debris_objects_tracked=2
+  satellite_r_m=6771000
+  satellite_theta_mdeg=0
+
+[T=00000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=2
+[T=01000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-summary] high_risk=0 watch=0 safe=2
+[T=02000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=0 energy_mj=0.0050
+
+[T=03000ms] --- OPENING TX DOWNLINK WINDOW (T6) ---
+  [TX-FRAME] #01 [SYNC:0xAA55] ts=000007D0 r=00673763 th=00000000 hr=0 dv=0 dr=0 cpu=100.00% [CRC:0751 G]
+  --- TX WINDOW CLOSED (1 packets) ---
+
+[T=05000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=2
+[T=10000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=2
+[T=11000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-summary] high_risk=0 watch=0 safe=2
+[T=15000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=2
+[T=20000ms] T1 [UPLINK] Applied catalog update: new=0 revised=1
+[T=20000ms] T1 [PHYSICS]   | sat r=6764387m θ=0 mdeg | debris_count=2
+[T=21000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=13 size_cm=12 dr_m=13 dtheta_mdeg=0 risk_confidence=0.9524
+  [risk-summary] high_risk=1 watch=0 safe=1
+[T=22000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=1 id=1:prox=13
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=64 id=1:prox_after=64
+[T=23000ms] T4 [DATALOG]   | ring_buffer count=1/16 high_risk=1 energy_mj=0.0241
+[T=25000ms] T1 [PHYSICS]   | sat r=6764335m θ=0 mdeg | debris_count=2
+[T=30000ms] T1 [PHYSICS]   | sat r=6764335m θ=0 mdeg | debris_count=2
+[T=31000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=65 size_cm=12 dr_m=65 dtheta_mdeg=0 risk_confidence=0.9518
+  [risk-summary] high_risk=1 watch=0 safe=1
+[T=32000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=1 id=1:prox=65
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=116 id=1:prox_after=116
+[T=35000ms] T1 [PHYSICS]   | sat r=6764283m θ=0 mdeg | debris_count=2
+[T=40000ms] T1 [UPLINK] Applied catalog update: new=1 revised=0
+[T=40000ms] T1 [PHYSICS]   | sat r=6764283m θ=0 mdeg | debris_count=3
+[T=41000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=117 size_cm=12 dr_m=117 dtheta_mdeg=0 risk_confidence=0.9512
+  [risk-item] debris_id=999 class=HIGH-RISK proximity=167 size_cm=18 dr_m=167 dtheta_mdeg=0 risk_confidence=0.9513
+  [risk-summary] high_risk=2 watch=0 safe=1
+[T=42000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=117 id=999:prox=167
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=168 id=1:prox_after=168 id=999:prox_after=219
+[T=43000ms] T4 [DATALOG]   | ring_buffer count=2/16 high_risk=2 energy_mj=0.0416
+[T=45000ms] T1 [PHYSICS]   | sat r=6764231m θ=0 mdeg | debris_count=3
+[T=50000ms] T1 [PHYSICS]   | sat r=6764231m θ=0 mdeg | debris_count=3
+[T=51000ms] T2 [COLLISION-RISK-REPORT]
+  [risk-item] debris_id=1 class=HIGH-RISK proximity=169 size_cm=12 dr_m=169 dtheta_mdeg=0 risk_confidence=0.9506
+  [risk-item] debris_id=999 class=HIGH-RISK proximity=219 size_cm=18 dr_m=219 dtheta_mdeg=0 risk_confidence=0.9509
+  [risk-summary] high_risk=2 watch=0 safe=1
+[T=52000ms] T3 [MANEUVER-RECOMMENDATION]
+  [maneuver-targets] count=2 id=1:prox=169 id=999:prox=219
+  [maneuver-action] type=thruster_burn time_to_execute_s=2 delta_v_cms=-3 delta_r_m=-1
+  [maneuver-status] executed=true worst_predicted_prox_after=220 id=1:prox_after=220 id=999:prox_after=271
+[T=55000ms] T1 [PHYSICS]   | sat r=6764179m θ=0 mdeg | debris_count=3
+
+[TELEMETRY-REPORT] timestamp=60000_ms (FINAL)
+  [satellite-state] r_m=6764179 theta_mdeg=0
+
+==================================================
+           FINAL RESOURCE REPORT
+==================================================
+[CPU-UTILIZATION]
+  cpu_utilization_pct=64.74
+  active_cycles=62450
+  sleep_cycles=34000
+  radio_cycles=500
+  total_cycles=96450
+
+[PER-TASK-CYCLES]
+  task_orbit_cycles=21600
+  task_risk_cycles=30800
+  task_maneuver_cycles=8000
+  task_telemetry_cycles=1500
+  task_tx_cycles=400
+
+[PCPI-ML-ACCELERATOR]
+  ml_accel_calls=6
+  ml_accel_cycles=150
+[ENERGY-BUDGET]
+  estimated_energy_mj=522.0000
+  budget_mj=20000.0000
+  remaining_energy_mj=19478.0000
+  battery_status=HEALTHY
+
+[OVERRUNS]
+  cycle_overrun_events=0
+==================================================
+Simulation complete.

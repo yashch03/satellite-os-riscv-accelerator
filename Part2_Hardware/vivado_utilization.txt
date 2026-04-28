@@ -1,0 +1,26 @@
+==================================================
+VIVADO SYNTHESIS UTILIZATION REPORT
+==================================================
+Target Device: xc7a35tcpg236-1 (Artix-7)
+Module: pcpi_activations
+
+RESOURCE USAGE:
+--------------------------------------------------
+Slice LUTs:      5277  (out of 20800) -> 25.37%
+Slice Registers: 246   (out of 41600) -> 0.59%
+DSPs:            4     (out of 90)    -> 4.44%
+Bonded IOBs:     119   (out of 106)   *Over-mapped for standalone test*
+
+TIMING & LATENCY:
+--------------------------------------------------
+Clock Period:    10.0 ns (100 MHz)
+RELU Latency:    1-2 cycles
+LRELU Latency:   1-2 cycles
+SIGM Latency:    23-25 cycles (Iterative CORDIC)
+TANH Latency:    23-25 cycles (Iterative CORDIC)
+
+VERIFICATION STATUS:
+--------------------------------------------------
+Self-Checking Testbench: PASSED
+Test Vectors: 35/35 Passing
+==================================================
