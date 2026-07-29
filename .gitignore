@@ -1,0 +1,26 @@
+# Build artifacts
+Part1_Software/bin/
+Part1_Software/build/
+*.o
+*.exe
+*.out
+
+# Executables produced by commands in README.md (bare names, no extension)
+/test_ml
+Part2_Hardware/demo
+Part2_Hardware/demo.elf
+Part2_Hardware/sim
+
+# Verilog simulation artifacts
+*.vcd
+*.vvp
+Part2_Hardware/*.vvp
+Part2_Hardware/*.vcd
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp

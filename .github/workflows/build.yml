@@ -1,0 +1,80 @@
+name: Build & Smoke Test
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-part1:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build Satellite OS
+        run: bash build.sh
+
+      - name: Run smoke test on sample scenario
+        run: bash run.sh Part1_Software/scenarios/conic_scenario_dataset.json > /tmp/ci_output.log
+
+      - name: Check for FINAL RESOURCE REPORT
+        run: grep -q "FINAL RESOURCE REPORT" /tmp/ci_output.log
+
+      - name: Multi-debris maneuver regression test
+        run: |
+          # conic_scenario_dataset.json's first T3 window has 2 simultaneous
+          # HIGH-RISK targets; both must be evaluated together (minimax),
+          # not just the single worst one.
+          grep -q "\[maneuver-targets\] count=2 id=1:prox=141 id=5:prox=58" /tmp/ci_output.log
+          grep -q "worst_predicted_prox_after=86 id=1:prox_after=86 id=5:prox_after=111" /tmp/ci_output.log
+
+      - name: Build & run ml_activations.c verification harness
+        run: |
+          gcc -Wall -Wextra -O2 -IPart1_Software/include \
+              -o /tmp/test_ml Part1_Software/test_ml_activations.c Part1_Software/src/ml_activations.c -lm
+          /tmp/test_ml | tee /tmp/ml_test_output.log
+          grep -q "FAILED:0" /tmp/ml_test_output.log
+
+      - name: Run uplink catalog-update scenario (regression test)
+        run: |
+          bash run.sh Part1_Software/scenarios/uplink_demo_scenario.json > /tmp/uplink_output.log
+          # Both scheduled uplink events must fire exactly once
+          grep -q "Applied catalog update: new=0 revised=1" /tmp/uplink_output.log
+          grep -q "Applied catalog update: new=1 revised=0" /tmp/uplink_output.log
+          # Regression guard: parse_debris_array must not spill past debris_catalog's
+          # closing bracket into uplink_updates (see README "Beyond the Spec" for the
+          # bug this caught) — debris_id=1 must appear exactly once per risk report,
+          # never duplicated.
+          test "$(grep -c 'debris_id=1 class=HIGH-RISK proximity=117' /tmp/uplink_output.log)" = "1"
+
+      - name: Upload run log
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-run-log
+          path: /tmp/ci_output.log
+
+  build-part2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+
+      - name: Run RTL testbench
+        run: |
+          cd Part2_Hardware
+          iverilog -o sim tb_pcpi_activations.v pcpi_activations.v
+          vvp sim | tee /tmp/tb_output.log
+          grep -q "FAILED:0" /tmp/tb_output.log
+
+      - name: Build demo.c (HOST_SIM reference mode)
+        run: |
+          cd Part2_Hardware
+          gcc -Wall -Wextra -O2 -o demo demo.c -lm
+          ./demo
+
+      - name: Upload testbench log
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-testbench-log
+          path: /tmp/tb_output.log
